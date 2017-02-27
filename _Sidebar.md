@@ -2,7 +2,8 @@
 
 [**Home**](https://github.com/GangBug/AgeofEmpiresII/wiki/Home)  
 
- * [GangBug](https://github.com/GangBug/AgeofEmpiresII/wiki/Home#GangBug)   
+ * [GangBug](https://github.com/GangBug/AgeofEmpiresII/wiki/Home##GangBug)   
+ * [Info & Links ](https://github.com/GangBug/AgeofEmpiresII/wiki/Home##Info)  
 
 [**Art**](https://github.com/GangBug/AgeofEmpiresII/wiki/Art)
 
