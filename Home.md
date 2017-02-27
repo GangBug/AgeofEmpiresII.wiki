@@ -16,7 +16,7 @@ The Age of Kings is set in the Middle Ages and contains thirteen playable civili
 * Aleix Cardona (CapitanLiteral) : UI
 * Josep Casanovas (Josef212): QA
 * Marc Lopez (MarcLF) : Designer 
-* Dani Triviño : Artist 
+* Dani Triviño (dibu13) : Artist 
 
 ##Info
 
