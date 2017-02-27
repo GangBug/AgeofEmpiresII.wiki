@@ -10,8 +10,8 @@
  * [Audio](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Art)   
 
 
-<ul>
-[**Code**](https://github.com/GangBug/AgeofEmpiresII/wiki/Code) 
+<ul> 
+<a href="https://github.com/GangBug/AgeofEmpiresII/wiki/Code">Code</a>
   <li>
       <a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI">UI</a>
       <ul>
