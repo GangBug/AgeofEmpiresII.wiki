@@ -28,6 +28,7 @@ Do You want to follow us in our development? Follo us in:
 Social media:
 * [**Twitter**](https://twitter.com/GangBug_Games)  
 * [**Facebook Page**](https://www.facebook.com/GangBug-1894673044100910/?fref=ts)  
+* [**Youtube Channel**](https://www.youtube.com/channel/UCVvhq5AMl1nNhEfPfvPxkTg)  
 
 Do You want to help us in our development? Now you can help us making issues for the Victorious Secret's QA departament: 
 
