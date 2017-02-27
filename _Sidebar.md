@@ -13,7 +13,7 @@
 
 [**UI**](https://github.com/GangBug/AgeofEmpiresII/wiki/UI)
 <ul>
-  <li>[UI Tutorial](https://github.com/GangBug/AgeofEmpiresII/wiki/UI-Tutorial)  </li>
+  <li><a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI-Tutorial">UI Tutorial</a></li>
   <li>Tea</li>
   <li>Milk</li>
 </ul>
