@@ -36,3 +36,7 @@ Do You want to help us in our development? Now you can help us making issues for
 [**Home**](https://github.com/GangBug/AgeofEmpiresII/wiki/Home)  
 
  * [GangBug](https://github.com/GangBug/AgeofEmpiresII/wiki/Home#GangBug)   
+
+[**Code Explanation**](https://github.com/GangBug/AgeofEmpiresII/wiki/Code-Explanation)
+
+ * [UI Tutorial](https://github.com/GangBug/AgeofEmpiresII/wiki/UI-Tutorial)   
