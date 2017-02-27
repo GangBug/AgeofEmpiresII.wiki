@@ -13,3 +13,4 @@
 [**Design**](https://github.com/GangBug/AgeofEmpiresII/wiki/Design)
  * [Intro](https://github.com/GangBug/AgeofEmpiresII/wiki/Design#intro)   
  * [Rules](https://github.com/GangBug/AgeofEmpiresII/wiki/Design#Rules)   
+ * [Mision analysis](https://github.com/GangBug/AgeofEmpiresII/wiki/Design#Mision-analysis) 
