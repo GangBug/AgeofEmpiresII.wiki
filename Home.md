@@ -20,7 +20,7 @@ The Age of Kings is set in the Middle Ages and contains thirteen playable civili
 
 Do You want to follow us in our development? Follo us in:
 
-* [**Public Trello**](https://github.com/GangBugt)  
+* [**Public Trello**](https://github.com/GangBug)  
 * [**Github GangBug Organization**](https://github.com/GangBug)  
 * [**Github GangBug Age of Empires II repository**](https://github.com/GangBug/AgeofEmpiresII) 
 * [**Github GangBug Releases**](https://github.com/GangBug/AgeofEmpiresII/releases)  
