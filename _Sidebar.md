@@ -12,7 +12,7 @@
 [**Code**](https://github.com/GangBug/AgeofEmpiresII/wiki/Code) 
 
 * [**UI**](https://github.com/GangBug/AgeofEmpiresII/wiki/UI)
-&nbsp;&nbsp;&nbsp;* [UI Tutorial](https://github.com/GangBug/AgeofEmpiresII/wiki/UI-Tutorial)  
+*&nbsp;&nbsp;&nbsp; [UI Tutorial](https://github.com/GangBug/AgeofEmpiresII/wiki/UI-Tutorial)  
 
 [**Design**](https://github.com/GangBug/AgeofEmpiresII/wiki/Design)
  * [Intro](https://github.com/GangBug/AgeofEmpiresII/wiki/Design#intro)   
