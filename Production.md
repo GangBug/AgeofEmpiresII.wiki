@@ -1,1 +1,15 @@
-Here we will show you the proces that we use and some methods
+
+
+How to know the time that every member of the team invests in the project?
+
+It should be noted that this is a difficult task, since being a group of students we can not establish schedules where the whole team get to work.That's why we have made a form of google where we fill each time we start an activity and we finish the following questions:
+
+- Name
+- Work Area
+- Start/finish
+- Task
+- Little description
+- Estimated Time
+- Comments
+
+After answer this, the google form is vinculed to a Google sheets, where the time is counted with algorithms and its calculated  every second that the team member invest. its calculated the ratio (Estimated time - Real time).
