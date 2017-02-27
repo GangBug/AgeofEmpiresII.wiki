@@ -6,8 +6,6 @@ Age of Empires II is a real-time strategy (RTS) video game developed by Ensemble
 
 The Age of Kings is set in the Middle Ages and contains thirteen playable civilizations. Players aim to gather resources, which they use to build towns, create armies, and defeat their enemies. There are five historically based campaigns, which constrict the player to specialized and story-backed conditions. There are three additional single-player game modes, and multiplayer is supported. 
 
-
-
 ##GangBug
 
 * Adrián Castillo (adriancl1) : Code 
@@ -26,6 +24,10 @@ Do You want to follow us in our development? Follo us in:
 * [**Github GangBug Organization**](https://github.com/GangBug)  
 * [**Github GangBug Age of Empires II repository**](https://github.com/GangBug/AgeofEmpiresII) 
 * [**Github GangBug Releases**](https://github.com/GangBug/AgeofEmpiresII/releases)  
+
+Social media:
+* [**Twitter**](https://twitter.com/GangBug_Games)  
+* [**Facebook Page**](https://www.facebook.com/GangBug-1894673044100910/?fref=ts)  
 
 Do You want to help us in our development? Now you can help us making issues for the Victorious Secret's QA departament: 
 
