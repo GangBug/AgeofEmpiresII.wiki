@@ -15,12 +15,8 @@
       <a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI">UI</a>
       <ul>
         <li><a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI-Tutorial">UI Tutorial</a></li>
-        <li>sadasd</li>
-        <li>Middsdsdlk</li>
       </ul>
   </li>
-  <li>Tea</li>
-  <li>Milk</li>
 </ul>
 
 
