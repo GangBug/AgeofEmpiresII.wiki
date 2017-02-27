@@ -12,7 +12,7 @@ The Age of Kings is set in the Middle Ages and contains thirteen playable civili
 * Esteban Marín (estebanmi) : Team Lead
 * Carlos Peralta (SrPerso) : Management
 * Aleix Cardona ([CapitanLiteral](https://github.com/CapitanLiteral)) : UI
-* Josep Casanovas (Josef212): QA
+* Josep Casanovas ([Josef21296](https://github.com/Josef212)): QA
 * Marc Lopez (MarcLF) : Designer 
 * Dani Triviño (dibu13) : Artist 
 
