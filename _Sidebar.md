@@ -11,6 +11,7 @@
 
 [**Code**](https://github.com/GangBug/AgeofEmpiresII/wiki/Code)
 <ul> 
+<li><a href="https://github.com/GangBug/AgeofEmpiresII/wiki/Tutorial">Tutorial</a></li>
 <li><a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI">Render</a></li>
   <li>
       <a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI">UI</a>
