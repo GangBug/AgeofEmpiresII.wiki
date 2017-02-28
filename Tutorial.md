@@ -1,3 +1,9 @@
+<h2>Modes d'execució</h2>
+Ara per ara tenim dos modes d'executar el joc.<br>
+<ul>
+<li>Normal -> En aquest mode s'imprimeix el joc de forma normal i per ara te la funcionalitat de fer un display de certes opcions de <b>debug</b> com imprimir els rectangles que engloben els components. <b>F1</b></li>
+<li>Debug -> Per a executar el joc d'aquesta manera es necessari passar-li com a parametre la opció <b>-debug</b> d'aquesta manera el joc s'executarà en mode editor</li>
+</ul>
 <h2>ViewPort</h2>
 <p>
 Que es el viewPort?
