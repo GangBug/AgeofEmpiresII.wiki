@@ -11,7 +11,7 @@ En Normal es fa un display del viewPort del joc i en versions futures també del
 En Debug es fa un display dels 3. Un, el mas gran es el display de l'editor. I dins, estaria el viewport del joc.<br>
 En el viewPort del joc que esta dins del viewPort de l'editor es veuran les coses amb el mateix tamany, ergo es veura una porció mes petita del món.<br>
 </p>
-
+<hr>
 <h3>
 <b>Advertencies!</b>
 </h3>
