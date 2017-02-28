@@ -45,10 +45,15 @@ Do You want to help us in our development? Now you can help us making issues for
 [**Art**](https://github.com/GangBug/AgeofEmpiresII/wiki/Art)
  * [Audio](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Art)   
 
-[**Code**](https://github.com/GangBug/AgeofEmpiresII/wiki/Code) 
-
-[**UI**](https://github.com/GangBug/AgeofEmpiresII/wiki/UI)
- * [UI Tutorial](https://github.com/GangBug/AgeofEmpiresII/wiki/UI-Tutorial)  
+[**Code**](https://github.com/GangBug/AgeofEmpiresII/wiki/Code)
+<ul> 
+  <li>
+      <a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI">UI</a>
+      <ul>
+        <li><a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI-Tutorial">UI Tutorial</a></li>
+      </ul>
+  </li>
+</ul>
 
 [**Design**](https://github.com/GangBug/AgeofEmpiresII/wiki/Design)
  * [Intro](https://github.com/GangBug/AgeofEmpiresII/wiki/Design#intro)   
