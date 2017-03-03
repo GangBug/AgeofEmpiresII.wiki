@@ -18,6 +18,10 @@ En Debug es fa un display dels 3. Un, el mas gran es el display de l'editor. I d
 En el viewPort del joc que esta dins del viewPort de l'editor es veuran les coses amb el mateix tamany, ergo es veura una porció mes petita del món.<br>
 </p>
 <hr>
+<h2>Animacions</h2>
+Per carregar animacions s'ha de pujar el png al zip (carpeta animation) junt amb el nou Units_data.xml editat. 
+Al codi s'ha d'afegir la textura (png) al Start de M_Animation i al SetUnit d'Animation (i obviament afegir la nova classe a unit_type al Unit.h).
+<hr>
 <h3>
 <b>Advertencies!</b>
 </h3>
