@@ -36,7 +36,7 @@
 </p>
 <h3>Page descriptions</h3>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Menu.png]]
-In this page we have four buttons
+<p>There are four buttons in this page</p>
 <ul>
 <li>Campaign, to start/load campaign</li>
 <li>About, here are the credits page</li>
