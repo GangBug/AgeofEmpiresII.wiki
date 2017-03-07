@@ -28,16 +28,16 @@ The development schedule is given by the milestones required by the investor, in
 
 The different versions of the game will be:
 
-*pVerticalSlide.V.1 - [Sunday 5-March-2017] 
-*pVerticalSlide.V.2 - [Sunday 19-March-2017] 
-*VerticalSlide.V.1 - [Friday 6-April-2017] 
-*VerticalSlide.V.2 - [Sunday 16-April-2017] 
-*pAlpha.V.1 - [Monday 24-April-2017] 
-*pAlpha.V.2 - [Sunday 30-April-2017] 
-*Alpha.V.1 - [Monday 8-May-2017] 
-*Alpha.V.2 - [Sunday 14-May-2017] 
-*Beta.V.1 - [Friday 19-May-2017] 
-*Gold.1.0 -[Monday 29-May-2017] 
+* pVerticalSlide.V.1 - [Sunday 5-March-2017] 
+* pVerticalSlide.V.2 - [Sunday 19-March-2017] 
+* VerticalSlide.V.1 - [Friday 6-April-2017] 
+* VerticalSlide.V.2 - [Sunday 16-April-2017] 
+* pAlpha.V.1 - [Monday 24-April-2017] 
+* pAlpha.V.2 - [Sunday 30-April-2017] 
+* Alpha.V.1 - [Monday 8-May-2017] 
+* Alpha.V.2 - [Sunday 14-May-2017] 
+* Beta.V.1 - [Friday 19-May-2017] 
+* Gold.1.0 -[Monday 29-May-2017] 
 
 You can look the Milestones & Sprint Calendary [Here](https://docs.google.com/spreadsheets/d/1k82ntm8-gNB5QWsCkAxxLcEzjlxJciXwk0tKcUZereM/edit?usp=sharing)
 
