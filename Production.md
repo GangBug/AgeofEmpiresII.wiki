@@ -11,5 +11,5 @@ It should be noted that this is a difficult task, since being a group of student
 - Little description
 - Estimated Time
 - Comments
-
+You can look the formulary [Here](https://goo.gl/forms/HNcvvcguIR7NN0Az2)
 After answer this, the google form is vinculed to a Google sheets, where the time is counted with algorithms and its calculated  every second that the team member invest. its calculated the ratio (Estimated time - Real time).
