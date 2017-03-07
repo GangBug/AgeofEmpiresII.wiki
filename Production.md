@@ -5,14 +5,14 @@
 
 In this document we find the bases of Game design with which you must against the game. At all times of development will follow the format of this document, if there is any doubt you should contact our designer.
 
-You can look the Game Design Document [Here](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document)
+You can look the Game Design Document [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document)
 
 #TDD
 
 The TDD is a document similar to the GDD, while the GDD focuses on how the game will work, the TDD explains how it will implement such functionality.
 Any doubts about the content of this document should be communicated to our Lead Programmer.
 
-You can look the Tech Design Document [Here](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document)
+You can look the Tech Design Document [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document)
 
 #Development Planning
 
@@ -39,9 +39,9 @@ The different versions of the game will be:
 * **Beta.V.1** - [Friday 19-May-2017] 
 * **Gold.1.0** -[Monday 29-May-2017] 
 
-You can look the Milestones & Sprint Calendary [Here](https://docs.google.com/spreadsheets/d/1k82ntm8-gNB5QWsCkAxxLcEzjlxJciXwk0tKcUZereM/edit?usp=sharing)
+You can look the Milestones & Sprint Calendary [**Here**](https://docs.google.com/spreadsheets/d/1k82ntm8-gNB5QWsCkAxxLcEzjlxJciXwk0tKcUZereM/edit?usp=sharing)
 
-You can look the gannt chart [Here](https://drive.google.com/open?id=19Mjywep_SlGhNFKeQjBVb_t3lK9dlvkz82MtXPwtg5U)
+You can look the gannt chart [**Here**](https://drive.google.com/open?id=19Mjywep_SlGhNFKeQjBVb_t3lK9dlvkz82MtXPwtg5U)
 
 #Risk Plan & Contingences
 
@@ -69,10 +69,10 @@ It should be noted that this is a difficult task, since being a group of student
 - Estimated Time
 - Comments
 
-You can look the formulary [Here](https://goo.gl/forms/chIBrNGgO7xpiRIY2)
+You can look the formulary [**Here**](https://goo.gl/forms/chIBrNGgO7xpiRIY2)
 
 After answer this, the google form is vinculed to a Google sheets, where the time is counted with algorithms and its calculated  every second that the team member invest. its calculated the ratio (Estimated time - Real time).
 
-You can look the Time sheet [Here](https://drive.google.com/open?id=1bdDWR9hMv14L4LKK-4zAMAalntJYR5GhmfuBbgMUSd8)
+You can look the Time sheet [**Here**](https://drive.google.com/open?id=1bdDWR9hMv14L4LKK-4zAMAalntJYR5GhmfuBbgMUSd8)
 
 
