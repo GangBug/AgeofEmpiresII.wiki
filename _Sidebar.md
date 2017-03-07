@@ -1,8 +1,8 @@
 ##index
 
-[**Home**](https://github.com/GangBug/AgeofEmpiresII/wiki/Home)  
- * [GangBug](https://github.com/GangBug/AgeofEmpiresII/wiki/Home##GangBug)   
- * [Info & Links ](https://github.com/GangBug/AgeofEmpiresII/wiki/Home##Info)  
+[**Home**](https://github.com/GangBug/AgeofEmpiresII/wiki/home)  
+ * [GangBug](https://github.com/GangBug/AgeofEmpiresII/wiki/Home#gangbug)   
+ * [Info & Links ](https://github.com/GangBug/AgeofEmpiresII/wiki/Home#info)  
 
 [**Production**](https://github.com/GangBug/AgeofEmpiresII/wiki/Production)
 
