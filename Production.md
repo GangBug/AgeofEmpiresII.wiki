@@ -1,6 +1,9 @@
 #Executive Sumary
 #GDD
+You can look the Game Design Document [Here](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document)
 #TDD
+You can look the Tech Design Document [Here](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document)
+
 #Risk Plan & Contingences
 #Development Planning
 ## Development Method
