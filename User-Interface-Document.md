@@ -31,3 +31,4 @@
     The overall structure of the application is relatively simple, as shown in the following diagram.
 </p>
 ![Diagram](AgeofEmpiresII/AOEJD.png)
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/AOEJD.png|alt=octocat]]
