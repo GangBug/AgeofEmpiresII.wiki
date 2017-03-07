@@ -1,4 +1,4 @@
-    <h1>Age of Empires</h1>
+<h1>Age of Empires</h1>
     <h2>User Interface Document</h2>
     <hr />
     <h2>Table of contents</h2>
