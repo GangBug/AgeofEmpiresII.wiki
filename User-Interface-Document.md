@@ -35,6 +35,7 @@
     There are three primary pages, each one can be accessed from the menu.
 </p>
 <h3>Page descriptions</h3>
+<b>Menu</b><br>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Menu.png]]
 <p>There are four buttons in this page</p>
 <ul>
@@ -43,3 +44,5 @@
 <li>Options, options setup</li>
 <li>Exit, closes the aplication</li>
 </ul>
+<b>Campaign</b><br>
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Campaign.png]]
