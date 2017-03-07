@@ -31,6 +31,6 @@
  * [Rules](https://github.com/GangBug/AgeofEmpiresII/wiki/Design#Rules)   
  * [Mision analysis](https://github.com/GangBug/AgeofEmpiresII/wiki/Design#Mision-analysis) 
 
-[**QA**](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-Plan)
+[**QA**](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow)
 
 
