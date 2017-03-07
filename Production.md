@@ -4,12 +4,23 @@ You can look the Game Design Document [Here](https://github.com/GangBug/AgeofEmp
 #TDD
 You can look the Tech Design Document [Here](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document)
 
-#Risk Plan & Contingences
+
+
 #Development Planning
 ## Development Method
 ## Development schedule
 
 You can look the gannt chart [Here](https://drive.google.com/open?id=19Mjywep_SlGhNFKeQjBVb_t3lK9dlvkz82MtXPwtg5U)
+
+#Risk Plan & Contingences
+
+In order to avoid and know how to react to any problems that we have during the development of the project, we try to have one or more contingencies for each of the potential risks and problems.
+
+* Lack of content for the completion of a sprint: As a primary contingency, all members of the team leave aside their tasks do not make the sprint dice to perform the tasks that are missing from finishing the sprint, if it is not possible to analyse itself. Content can be skipped or be expanded to the next sprint
+* Lack of content for completing a milestone: As with the lack of content of a sprint, all members will focus on milestone tasks and the importance of missing content. All important content is finalized.
+* Unstable versions: All versions of the game to be stable, a QA time is made in order to make the versions stable, in case you do not have a stable version, a version will not be made.
+* Disappearance of a member of the team: In this case the other members analyse the tasks of the member and among all the contents of the ring of the game as achieved a version with the minimum content marked by the GDD.
+* Lack of budget: This will avoid adding an emergency fund.
 
 
 #Time Control
