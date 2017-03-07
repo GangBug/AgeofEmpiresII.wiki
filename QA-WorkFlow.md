@@ -22,37 +22,37 @@ All testers will report any bug using Github issues system following the next te
 
 
 
-* * Status:
+#Status:
 This is marked by the QA lead and marks the situation of the issue inside all the process:
 
-New: It passes to QA lead to its approval and assignation.
-Assigned: Issue already into a developer’s hands but still not working on it.
-Working on: The developer is working to solve the issue.
-To verify: The solution must be checked and approved or denied.
-Reopen: Issue not solved and must be solved again.
-Closed: Issue solved properly and now closed.
-Duplicated: In case a duplicated issue is found.
-Wontfix: Issues that will never be fixed.
-Could not reproduce: If QA lead or the developer can’t reproduce it, it returns to the tester or it’s closed.
-Need more info: Description is no clear and passes to tester in order to complete the description or clarify it.
-Rejected: Not actually an issue, only a misinterpretation by the tester.
+* New: It passes to QA lead to its approval and assignation.
+* Assigned: Issue already into a developer’s hands but still not working on it.
+* Working on: The developer is working to solve the issue.
+* To verify: The solution must be checked and approved or denied.
+* Reopen: Issue not solved and must be solved again.
+* Closed: Issue solved properly and now closed.
+* Duplicated: In case a duplicated issue is found.
+* Wontfix: Issues that will never be fixed.
+* Could not reproduce: If QA lead or the developer can’t reproduce it, it returns to the tester or it’s closed.
+* Need more info: Description is no clear and passes to tester in order to complete the description or clarify it.
+* Rejected: Not actually an issue, only a misinterpretation by the tester.
 
-- Priority:
+#Priority:
 Indicates how urgent to solve is the issue. There are 4 levels of priority:
 
-Critical: Must be fixed immediately, the entire product is affected by this.
-High: Feature affected is not usable.
-Medium: Noticeable problem that can cause problems.
-Low: Not important issues.
+* Critical: Must be fixed immediately, the entire product is affected by this.
+* High: Feature affected is not usable.
+* Medium: Noticeable problem that can cause problems.
+* Low: Not important issues.
 
 
-- Severity:
+#Severity:
 This indicates how the issue affects the system. There are 4 levels of severity:
 
-Crash: Crashes the game. This ones must be also critical priority.
-Major: Functionality not working as should and affects a lot to the gameplay.
-Moderate: Functionality works almost as it should or almost all the times, has not a big impact but sometimes can cause problems.
-Low: Minor errors that doesn’t affect the functionality. Most of them are graphic problems.
+* Crash: Crashes the game. This ones must be also critical priority.
+* Major: Functionality not working as should and affects a lot to the gameplay.
+* Moderate: Functionality works almost as it should or almost all the times, has not a big impact but sometimes can cause problems.
+* Low: Minor errors that doesn’t affect the functionality. Most of them are graphic problems.
 
 
 
