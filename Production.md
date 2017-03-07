@@ -1,15 +1,25 @@
 #Executive Sumary
+(Work in progress)
+
 #GDD
+
+In this document we find the bases of Game design with which you must against the game. At all times of development will follow the format of this document, if there is any doubt you should contact our designer.
+
 You can look the Game Design Document [Here](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document)
+
 #TDD
 You can look the Tech Design Document [Here](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document)
 
+The TDD is a document similar to the GDD, while the GDD focuses on how the game will work, the TDD explains how it will implement such functionality.
+Any doubts about the content of this document should be communicated to our Lead Programmer
 
 
 #Development Planning
+(Work in progress)
 ## Development Method
+(Work in progress)
 ## Development schedule
-
+(Work in progress)
 You can look the gannt chart [Here](https://drive.google.com/open?id=19Mjywep_SlGhNFKeQjBVb_t3lK9dlvkz82MtXPwtg5U)
 
 #Risk Plan & Contingences
