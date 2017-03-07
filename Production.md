@@ -1,3 +1,7 @@
+#Executive Sumary
+#GDD
+#TDD
+#Risk Plan & Contingences
 
 #Time Control
 How to know the time that every member of the team invests in the project?
