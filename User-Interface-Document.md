@@ -14,4 +14,15 @@
     <li>Page descriptions</li>
     <li>Elements</li>
 </ul>
-<div id="content"></div>
+<h2>Introduction</h2>
+<p>
+    This document describes the User Interface of <b>Age of Empires - Jigoku do</b>.
+</p>
+<h3>About this document</h3>
+<p>
+    This document is divided in the following parts:
+    <ul>
+        <li>Structure and Navigation, describes the structure of the application and in wich way players will navigate</li>
+        <li>Screen descriptions, detailed information about each page.</li>
+    </ul>
+</p>
