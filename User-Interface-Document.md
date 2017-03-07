@@ -30,4 +30,4 @@
 <p>
     The overall structure of the application is relatively simple, as shown in the following diagram.
 </p>
-<img href="https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/AOEJD.png" />
+![Diagram](AgeofEmpiresII/AOEJD.png)
