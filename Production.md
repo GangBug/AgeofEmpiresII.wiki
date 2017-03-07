@@ -2,6 +2,12 @@
 #GDD
 #TDD
 #Risk Plan & Contingences
+#Development Planning
+## Development Method
+## Development schedule
+
+You can look the gannt chart [Here](https://drive.google.com/open?id=19Mjywep_SlGhNFKeQjBVb_t3lK9dlvkz82MtXPwtg5U)
+
 
 #Time Control
 How to know the time that every member of the team invests in the project?
