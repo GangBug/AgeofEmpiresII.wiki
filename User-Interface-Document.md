@@ -31,3 +31,8 @@
     The overall structure of the application is relatively simple, as shown in the following diagram.
 </p>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/AOEJD.png]]
+<p>
+    There are three primary pages, each one can be accessed from the menu.
+</p>
+<h3>Page descriptions</h3>
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Menu.png]]
