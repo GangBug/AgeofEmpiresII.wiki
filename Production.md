@@ -21,6 +21,8 @@ In order to avoid and know how to react to any problems that we have during the 
 * Unstable versions: All versions of the game to be stable, a QA time is made in order to make the versions stable, in case you do not have a stable version, a version will not be made.
 * Disappearance of a member of the team: In this case the other members analyse the tasks of the member and among all the contents of the ring of the game as achieved a version with the minimum content marked by the GDD.
 * Lack of budget: This will avoid adding an emergency fund.
+* A PC of a member of the team is broken: The management has an electronic equipment in addition to spare parts pc, in case the PC can not be fixed, it has a clean laptop with all the programs that will be used during the development.
+* Any member should forget the completion of the form: It can happen that it reacts and it is agreed during the accomplishment of the task, in this case the member will put in the comment of the form the hour that has begun to realize the task and The estimated time in the section that touches you. In case you do not remember, the time you have been working will not be counted and therefore you will not be able to collect the established hours.
 
 
 #Time Control
