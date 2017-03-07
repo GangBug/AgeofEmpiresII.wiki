@@ -85,8 +85,8 @@ As there’s no beta delivery we will jump directly from alpha to gold so before
 On this phase of the project and after solving all critical and major bugs we will focus a lot more in lower bugs and problems that are usually ignored in earlier stages in order to have a good looking game.
 
 
-https://drive.google.com/file/d/0B3cZbBRTV1iZTDViQ3FqNldQN1E/view?usp=sharing
 
+![](https://drive.google.com/file/d/0B3cZbBRTV1iZTDViQ3FqNldQN1E/view?usp=sharing)
 This is the basic schema of the QA workflow. 
 #
 #
