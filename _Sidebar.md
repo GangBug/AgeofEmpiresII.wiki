@@ -3,6 +3,7 @@
 [**Home**](https://github.com/GangBug/AgeofEmpiresII/wiki/home)  
  * [GangBug](https://github.com/GangBug/AgeofEmpiresII/wiki/Home#gangbug)   
  * [Info & Links ](https://github.com/GangBug/AgeofEmpiresII/wiki/Home#info)  
+ * [Index ](https://github.com/GangBug/AgeofEmpiresII/wiki/Home#index)  
 
 [**Production**](https://github.com/GangBug/AgeofEmpiresII/wiki/Production)
 
