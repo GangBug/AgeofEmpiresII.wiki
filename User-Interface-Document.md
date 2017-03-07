@@ -36,3 +36,10 @@
 </p>
 <h3>Page descriptions</h3>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Menu.png]]
+In this page we have four buttons
+<ul>
+<li>Campaign, to start/load campaign</li>
+<li>About, here are the credits page</li>
+<li>Options, options setup</li>
+<li>Exit, closes the aplication</li>
+</ul>
