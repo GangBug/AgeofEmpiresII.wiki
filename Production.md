@@ -20,7 +20,10 @@ You can look the Tech Design Document [**Here**](https://github.com/GangBug/Ageo
 
 ## Development Method
 
-(Work in progress)
+Around the methodology of work that we are going to use we will focus on the methodology Agile Scrum. We implemented two meetings a week, where we treated all the production issues of that moment. These meetings are scheduled for Tuesdays at 12:00 and on Fridays at 12:00.
+
+We will also make a daily meeting in our curse channel, where we will try the three questions:
+
 
 ## Development schedule
 
