@@ -2,13 +2,13 @@
 (Work in progress)
 
 #GDD
-
+(Work in progress)
 In this document we find the bases of Game design with which you must against the game. At all times of development will follow the format of this document, if there is any doubt you should contact our designer.
 
 You can look the Game Design Document [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document)
 
 #TDD
-
+(Work in progress)
 The TDD is a document similar to the GDD, while the GDD focuses on how the game will work, the TDD explains how it will implement such functionality.
 Any doubts about the content of this document should be communicated to our Lead Programmer.
 
@@ -24,7 +24,7 @@ Around the methodology of work that we are going to use we will focus on the met
 
 We will also make a daily meeting in our curse channel, where we will try the three questions:
 
-
+(Work in progress)
 ## Development schedule
 
 The development schedule is given by the milestones required by the investor, in this case adapted to the delivery dates. Some of these have advanced the milestone of ALPHA as the project has a BETA phase.
