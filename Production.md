@@ -73,6 +73,7 @@ Adds:
   * Improved map
   * second mision done & third mision in progress
   * Save & load system
+  * The game will stop ( the animations will continue without damage)
   * Units added:
     * archer
     * Monk
@@ -86,8 +87,15 @@ Adds:
     * Monastery
 
 * **Beta.V.1** - [Friday 19-May-2017] 
-* **Gold.1.0** -[Monday 29-May-2017] 
+Adds: 
+  * Bug Fixes
+  * Misions concluded
+  * Map finished
+  * UI Final
+  * Conversations
 
+* **Gold.1.0** -[Monday 29-May-2017] 
+  * Game finished
 You can look the Milestones & Sprint Calendary [**Here**](https://docs.google.com/spreadsheets/d/1k82ntm8-gNB5QWsCkAxxLcEzjlxJciXwk0tKcUZereM/edit?usp=sharing)
 
 You can look the gannt chart [**Here**](https://drive.google.com/open?id=19Mjywep_SlGhNFKeQjBVb_t3lK9dlvkz82MtXPwtg5U)
