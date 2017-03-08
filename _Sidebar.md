@@ -1,4 +1,4 @@
-``##index
+##index
 
 [**Home**](https://github.com/GangBug/AgeofEmpiresII/wiki/home)  
 
@@ -73,7 +73,4 @@
 </ul>
 
 [**Design**](https://github.com/GangBug/AgeofEmpiresII/wiki/Design)
-
-***
-fefwe
 ***
