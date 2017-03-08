@@ -86,7 +86,7 @@ Adds:
     * Archery
     * Monastery
 
-* **Beta.V.1** - [Friday 19-May-2017] 
+* **Beta.V-0.7** - [Friday 19-May-2017] 
 Adds: 
   * Bug Fixes
   * Misions concluded
@@ -94,7 +94,7 @@ Adds:
   * UI Final
   * Conversations
 
-* **Gold.1.0** -[Monday 29-May-2017] 
+* **Gold V-1.0** -[Monday 29-May-2017] 
   * Game finished
 
 
