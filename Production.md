@@ -31,7 +31,7 @@ The development schedule is given by the milestones required by the investor, in
 
 The different milestones of the game will be:
 
-* **Production Docs & Pitch Presentation** - [Monday 6-March-2017]
+* **Production Docs & Pitch Presentation** - [Monday 9-March-2017]
 Adds:
   * Production plan
   * Game Design Document
