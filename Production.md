@@ -57,6 +57,8 @@ Adds:
     * Villagers (woman & man)
     * Samurai
     * knight
+    * zerglings
+    * Boss
   * Buldings added:
     * Town Center (with villager creator)
     * Mill
@@ -68,9 +70,20 @@ Adds:
 Adds:
   * Dialogues & almost Story UI Added
   * UI Menus finished
-  * Improved story map
+  * Improved map
   * second mision done & third mision in progress
-  * Save & load syste
+  * Save & load system
+  * Units added:
+    * archer
+    * Monk
+    * Ranged daemon
+    * Superior Daemon
+  * Implemented Boss Battle
+  * Buldings added:
+    * Mine?
+    * House?
+    * Archery
+    * Monastery
 
 * **Beta.V.1** - [Friday 19-May-2017] 
 * **Gold.1.0** -[Monday 29-May-2017] 
