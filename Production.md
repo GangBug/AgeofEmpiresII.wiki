@@ -33,12 +33,12 @@ The different milestones of the game will be:
 
 * **Production Docs & Pitch Presentation ** - [Sunday 6-March-2017] 
 Includes:
-  >Production plan
-  >Game Design Document
-  >Technical Design Document
-  >UI Plan
-  >QA WorkFlow
-  >Art & Audio Bibles
+  * Production plan
+  * Game Design Document
+  * Technical Design Document
+  * UI Plan
+  * QA WorkFlow
+  * Art & Audio Bibles
 
 * **pVerticalSlide.V.2** - [Sunday 19-March-2017] 
 * **VerticalSlide.V.1** - [Friday 6-April-2017] 
