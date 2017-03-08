@@ -29,9 +29,11 @@ We will also make a daily meeting in our curse channel, where we will try the th
 
 The development schedule is given by the milestones required by the investor, in this case adapted to the delivery dates. Some of these have advanced the milestone of ALPHA as the project has a BETA phase.
 
-The different versions of the game will be:
+The different milestones of the game will be:
 
-* **pVerticalSlide.V.1** - [Sunday 5-March-2017] 
+* **Production Docs & Pitch Presentation ** - [Sunday 6-March-2017] 
+` sdas `
+
 * **pVerticalSlide.V.2** - [Sunday 19-March-2017] 
 * **VerticalSlide.V.1** - [Friday 6-April-2017] 
 * **VerticalSlide.V.2** - [Sunday 16-April-2017] 
