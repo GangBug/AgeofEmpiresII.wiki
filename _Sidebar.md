@@ -10,6 +10,9 @@
 
  * [Executive Summary](https://github.com/GangBug/AgeofEmpiresII/wiki/Production)
  * [Risks & Contingeces Plan](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#risk-plan--contingences)
+ * [Development Planning](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#development-method)
+   * [Development Method](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#development-planning)
+   * [Development schedule](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#development-schedule)
 
 [**Tech Design Document**](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document)
 
