@@ -31,8 +31,8 @@ The development schedule is given by the milestones required by the investor, in
 
 The different milestones of the game will be:
 
-* **Production Docs & Pitch Presentation ** - [Sunday 6-March-2017] 
-Includes:
+* **Production Docs & Pitch Presentation ** - [Monday 6-March-2017]
+Adds:
   * Production plan
   * Game Design Document
   * Technical Design Document
@@ -40,13 +40,38 @@ Includes:
   * QA WorkFlow
   * Art & Audio Bibles
 
-* **pVerticalSlide.V.2** - [Sunday 19-March-2017] 
-* **VerticalSlide.V.1** - [Friday 6-April-2017] 
-* **VerticalSlide.V.2** - [Sunday 16-April-2017] 
-* **pAlpha.V.1** - [Monday 24-April-2017] 
-* **pAlpha.V.2** - [Sunday 30-April-2017] 
-* **Alpha.V.1** - [Monday 8-May-2017] 
-* **Alpha.V.2** - [Sunday 14-May-2017] 
+* **Vertical Slide V-0.2** - [Friday 7-April-2017] 
+Adds:
+  * Movement of one unit fully animated
+  * First Version of the Map
+  * Basic UI ingame
+
+* **Pre-Alpha V-0.3** - [Monday 24-April-2017] 
+Adds:
+  * UI Menu almost done
+  * Villagers movement & animations
+  * Resource System
+  * Villagers can create buldings
+  * First Mision almost done (Story UI & archers will be missing)
+  * Units added:
+    * Villagers (woman & man)
+    * Samurai
+    * knight
+  * Buldings added:
+    * Town Center (with villager creator)
+    * Mill
+    * Barracks (With samurai Creator)
+    * Stable (With knight Creator)
+    * Tower
+
+* **Alpha.V-0.5** - [Monday 8-May-2017] 
+Adds:
+  * Dialogues & almost Story UI Added
+  * UI Menus finished
+  * Improved story map
+  * second mision done & third mision in progress
+  * Save & load syste
+
 * **Beta.V.1** - [Friday 19-May-2017] 
 * **Gold.1.0** -[Monday 29-May-2017] 
 
