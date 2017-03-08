@@ -96,6 +96,8 @@ Adds:
 
 * **Gold.1.0** -[Monday 29-May-2017] 
   * Game finished
+
+
 You can look the Milestones & Sprint Calendary [**Here**](https://docs.google.com/spreadsheets/d/1k82ntm8-gNB5QWsCkAxxLcEzjlxJciXwk0tKcUZereM/edit?usp=sharing)
 
 You can look the gannt chart [**Here**](https://drive.google.com/open?id=19Mjywep_SlGhNFKeQjBVb_t3lK9dlvkz82MtXPwtg5U)
@@ -111,7 +113,6 @@ In order to avoid and know how to react to any problems that we have during the 
 * **Lack of budget**: This will avoid adding an emergency fund.
 * **A PC of a member of the team is broken**: The management has an electronic equipment in addition to spare parts pc, in case the PC can not be fixed, it has a clean laptop with all the programs that will be used during the development.
 * **Any member should forget the completion of the form**: It can happen that it reacts and it is agreed during the accomplishment of the task, in this case the member will put in the comment of the form the hour that has begun to realize the task and The estimated time in the section that touches you. In case you do not remember, the time you have been working will not be counted and therefore you will not be able to collect the established hours.
-
 
 #Time Control
 How to know the time that every member of the team invests in the project?
