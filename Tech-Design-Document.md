@@ -8,7 +8,7 @@ Our game will be a short campaign with 3 missions based on the mechanics found o
 * Classic Age of Empires II Gameplay.
 
 <h2>UML</h2>
-UML GOES HERE
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/UML.PNG]]
 
 <h2>Code Style</h2>
 * **Classes**: Upper camel case.   
