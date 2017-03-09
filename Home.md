@@ -36,29 +36,77 @@ Do You want to help us in our development? Now you can help us making issues for
 
 ##index
 
-[**Home**](https://github.com/GangBug/AgeofEmpiresII/wiki/Home)  
- * [GangBug](https://github.com/GangBug/AgeofEmpiresII/wiki/Home##GangBug)   
- * [Info & Links ](https://github.com/GangBug/AgeofEmpiresII/wiki/Home##Info)  
 
-[**Production**](https://github.com/GangBug/AgeofEmpiresII/wiki/Production)
+[**Home**](https://github.com/GangBug/AgeofEmpiresII/wiki/home)  
 
-[**Art**](https://github.com/GangBug/AgeofEmpiresII/wiki/Art)
- * [Audio](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Art)   
+ * [GangBug](https://github.com/GangBug/AgeofEmpiresII/wiki/Home#gangbug)   
+ * [Info & Links ](https://github.com/GangBug/AgeofEmpiresII/wiki/Home#info)  
+ * [Index ](https://github.com/GangBug/AgeofEmpiresII/wiki#index)  
+
+[**Production Plan**](https://github.com/GangBug/AgeofEmpiresII/wiki/Production)
+
+ * [Executive Summary](https://github.com/GangBug/AgeofEmpiresII/wiki/Production)
+ * [Risks & Contingeces Plan](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#risk-plan--contingences)
+ * [Development Planning](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#development-method)
+   * [Development Method](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#development-planning)
+   * [Development schedule](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#development-schedule)
+ * [Time Control](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#time-control)
+
+[**Tech Design Document**](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document)
+
+ * [Technical Goals](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document#technical-goals)
+ * [Code Style](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document#code-style)
+ * [Target Hardware](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document#target-hardware)
+ * [Version List](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document#version-list)
+ * [Delivery Method](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document#delivery-method)
+
+[**Game Design Document**]()
+
+ * [part1]()
+ * [part2]()
+ * [part3]()
+
+[**Quality Assurance WorkFlow**](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow)
+
+ * [Bug reports](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow#bug-reports)
+ * [Status](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow#status)
+ * [Priority](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow#priority)
+ * [Severity](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow#severity)
+ * [QA on production](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow#qa-on-production)
+
+[**User Interface Document**](https://github.com/GangBug/AgeofEmpiresII/wiki/User-Interface-Document)
+
+ * [Table of contents](https://github.com/GangBug/AgeofEmpiresII/wiki/User-Interface-Document#table-of-contents)
+ * [Introduction](https://github.com/GangBug/AgeofEmpiresII/wiki/User-Interface-Document#introduction)
+ * [Structure and Navigation](https://github.com/GangBug/AgeofEmpiresII/wiki/User-Interface-Document#structure-and-navigation)
+ * [Page descriptions](https://github.com/GangBug/AgeofEmpiresII/wiki/User-Interface-Document#page-descriptions)
+   * [Menu]()
+   * [Campaign]()
+ * [NextPart]()
+
+[**Art Bible**]()
+
+   * [part1]()
+   * [part2]()
+   * [part3]()
+
+[**Audio Bible**]()
+
+   * [part1]()
+   * [part2]()
+   * [part3]()
 
 [**Code**](https://github.com/GangBug/AgeofEmpiresII/wiki/Code)
 <ul> 
+<li><a href="https://github.com/GangBug/AgeofEmpiresII/wiki/Tutorial">Tutorial</a></li>
+
+<li><a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI">Render</a></li>
   <li>
-      <a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI"><b><i>UI</i></b></a>
+      <a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI">UI</a>
       <ul>
         <li><a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI-Tutorial">UI Tutorial</a></li>
       </ul>
   </li>
 </ul>
 
-[**Design**](https://github.com/GangBug/AgeofEmpiresII/wiki/Design)
- * [Intro](https://github.com/GangBug/AgeofEmpiresII/wiki/Design#intro)   
- * [Rules](https://github.com/GangBug/AgeofEmpiresII/wiki/Design#Rules)   
- * [Mision analysis](https://github.com/GangBug/AgeofEmpiresII/wiki/Design#Mision-analysis) 
-
-[**QA**](https://github.com/GangBug/AgeofEmpiresII/wiki/QA)
-
+***
