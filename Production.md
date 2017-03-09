@@ -100,6 +100,10 @@ Adds:
 
 You can look the Milestones & Sprint Calendary [**Here**](https://docs.google.com/spreadsheets/d/1k82ntm8-gNB5QWsCkAxxLcEzjlxJciXwk0tKcUZereM/edit?usp=sharing)
 
+
+
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/P_Ganttchart.JPG]]
+
 You can look the gannt chart [**Here**](https://drive.google.com/open?id=19Mjywep_SlGhNFKeQjBVb_t3lK9dlvkz82MtXPwtg5U)
 
 #Risk Plan & Contingences
