@@ -46,4 +46,4 @@ You can look the QA WorkFlow  [**Here**](https://github.com/GangBug/AgeofEmpires
 #User Interface Document
 The User Interface Document describes the user interface that we will use, including Menus and in-game mockups to show how we want the UI to look along with descriptions. It also includes diagrams that represent how everything is structured and how the player will navigate through the interface.
 
-You can look the User Interface Plan [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/User-Interface-Document)
+You can look the User Interface Document [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/User-Interface-Document)
