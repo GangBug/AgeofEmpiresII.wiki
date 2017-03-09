@@ -46,3 +46,5 @@
 </ul>
 <b>Campaign</b><br>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Campaign.png]]
+<b>Ingame</b><br>
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Ingame.png]]
