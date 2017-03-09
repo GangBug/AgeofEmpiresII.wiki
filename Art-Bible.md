@@ -34,7 +34,7 @@ For AI enemies and their corresponding game elements, we use as main reference "
 <p>The files with which the sprites are worked will be in the format ".psd", uploaded to the "Google Drive" folder of the project.</p>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/05.jpg|width=100px|height=100px]]
 <p>The extraction of the sprites used by the game will always be in ".png" format and will be uploaded to the project's "Github" repository.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/06.png]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/06.png|width=200px|height=100px]]
 
 <h3>Order and nomenclature</h3>
 <p>The sprites are sorted according to the following folder structure:</p>
@@ -88,7 +88,7 @@ P.E .: For the sprites of the red samurai, a folder would be created inside the 
 <p>
     The color palette used to differentiate the units is as follows:
 </p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/10b.png]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/10b.png|width=400px|height=50px|align=center]]
 <p>
     As you can see it has a contrast with the color palettes that were used in the previous images very high.
 </p>
