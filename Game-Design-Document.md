@@ -132,4 +132,9 @@ Y de las siguientes unidades:
 ###Lumber Camp
 ![Lumber Camp](http://vignette1.wikia.nocookie.net/ageofempires/images/a/a1/Lumbercamps_hd.PNG/revision/latest?cb=20161224024630.png)
 
+##Map
+Map
+##Core Loop
+Core Loop
+
 
