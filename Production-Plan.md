@@ -28,6 +28,16 @@ We will also make a daily meeting in our curse channel, where we will try the th
 
 •	What do I need or will need (both material and human resources)?
 
+
+In addition to all these meetings a meeting will be added every Monday where only the management and the lead will be to analyze how the different tasks are being carried out.After this meeting will be updated the list of tasks in the trello platform.
+
+In the trello lie 5 states for the activities:
+
+* **TO DO**: Tasks to do
+* **In process**: Tasks that are under development
+* **Obstructed**: Tasks that can not be performed because of the need for another task to be completed before
+* **To Check**: After performing a task is placed in check, the only one that can place the task in finished is the one in charge of QA
+
 ## Development schedule
 
 The development schedule is given by the milestones required by the investor, in this case adapted to the delivery dates. Some of these have advanced the milestone of ALPHA as the project has a BETA phase.
