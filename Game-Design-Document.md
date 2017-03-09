@@ -33,4 +33,19 @@ El principal objetivo de AoE 2: Jigoku Do es completar cada mission de una maner
  *	(Recompensa tangible: derrotar al jefe enemigo) 
  *	(Recompensa intangible: Sonido de muerte, música de victoria) 
 
+##Gameplay Subsystems
+Toda la jugabilidad de Jigoku Do se basa en dos sistemas:
+*	Creación y control de unidades.
+*	Recolección de recursos.
+###Unit creation and management
+El jugador tendrá la capacidad de controlar sus tropas. Para ejercer dicho control primero seleccionará y después ordenará movimiento o ataque.
+*	Mover: todas las tropas tendrán la capacidad de moverse en ambos ejes X y Y. (esto parece q sea que van por el raíl X y el Y)
+*	Atacar: Las tropas tendrán la capacidad de atacar a cualquier unidad enemiga a su alcance. 
+El jugador tendrá la opción de crear más tropas en los edificios pertinentes a cambio de los recursos necesarios.
+
+El jugador aprende el funcionamiento del juego (reglas, objetivos y recompensas) por ensayo y error, y sobre todo por experiencia previa si ha jugado al género o es un antiguo jugador de AoE. No existe ningún tipo de tutorial o guía a excepción de lo ofrecido en GitHub. 
+###Resources gathering and management
+Test
+
+
 
