@@ -52,7 +52,7 @@
     * [Friendly Units](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#friendly-units)
     * [Hostile Units](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#hostile-units)
   * [Buildings](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#buildings)
-  * [Map](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#map)
+  * [Map and Campaign](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#map)
   * [Core Loop](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#core-loop)
   * [Controls](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#controls)
  * [Contingency plans](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#contingency-plans)
