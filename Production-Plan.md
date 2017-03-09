@@ -108,7 +108,6 @@ As in all the companies of the sector we must know that the most valuable resour
 
 ###Budget
 
-* Personnel 
 
  Personnel | Mensual Cost | Time  |Total Cost
 
@@ -136,7 +135,6 @@ As in all the companies of the sector we must know that the most valuable resour
 
 ---|---|Total| 47409€
 
---- | --- | --- | ---
 
 * Contingence Fund
  Total Cost | 47409€ | 10% | 4740.9
