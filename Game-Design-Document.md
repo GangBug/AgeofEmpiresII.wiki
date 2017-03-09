@@ -125,7 +125,13 @@ Explanation.
 ![Lumber Camp](http://vignette1.wikia.nocookie.net/ageofempires/images/a/a1/Lumbercamps_hd.PNG/revision/latest?cb=20161224024630.png)
 
 ##Map
-Map
+###Player Inicial Spawn Point
+![SpawnPoint](https://gyazo.com/6b584f987807b2296dcc3770fc41ba27.png)
+###Player Village
+![City 1](https://gyazo.com/d201af49a07aaa20f18f00bedc2645b3.png)
+![City 2](https://gyazo.com/4b4664bb9c6b768e6173c795187d0079.png)
+###Enemy Fortress
+![Fortress](https://gyazo.com/d057a5510e8cf73433a14606b71981bf.png)
 ##Core Loop
 Core Loop
 ##Controls
