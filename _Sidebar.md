@@ -34,8 +34,8 @@
 
 [**Game Design Document**]()
 
- * Overview()
- ** Game Pillars()
+ * [Overview]()
+ ** [Game Pillars]()
  * [part2]()
  * [part3]()
 
