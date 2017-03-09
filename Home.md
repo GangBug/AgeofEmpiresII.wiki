@@ -1,4 +1,4 @@
-Welcome to the AgeofEmpires II:JIGOKU DO wiki!
+Welcome to the AgeofEmpires II:  JIGOKU DO wiki!
 
 Age of Empires II is a real-time strategy (RTS) video game developed by Ensemble Studios and published by Microsoft. Released in 1999 for the Microsoft Windows and Macintosh operating systems.
 
