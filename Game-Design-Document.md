@@ -56,13 +56,10 @@ To collect resources, you must have a basic unit (peasant) and a resource collec
 
 ## Mechanics
 The player will interact with the entire game through two elements. Mouse and a Keyboard.
-
 ###Cursor
 Main player-game interaction element through which you can select units and buildings. The gameplay is based on the original RTS Age of Empires 2.
-
 ###Select
 In both axes the player can select by holding down the left button.
-
 ###Order
 With the right mouse click once a troop is selected, you can order different tasks: building, collecting, moving and attacking.
 With the left mouse click if it is a basic unit the one that has selected can order the construction / repair of buildings.
