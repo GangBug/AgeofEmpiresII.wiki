@@ -26,12 +26,10 @@ You can look the Game Design Document [**Here**](https://github.com/GangBug/Ageo
 (Work in progress)
 #Tech Design Document
 
-The TDD is a document similar to the GDD, while the GDD focuses on how the game will work, the TDD explains how it will implement such functionality.
-Any doubts about the content of this document should be communicated to our Lead Programmer.
+The TDD is a document where we detail how we will work in the development phase. It includes the code style we must follow while programming, an UML to structure our game, and some other details about how we'll work while we are in the development phase of the project. Any doubts about the content of this document should be communicated to our Lead Programmer.
 
 You can look the Tech Design Document [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document)
 
-(Work in progress)
 #Art Bible
 (Work in progress)
 #Audio Bible
