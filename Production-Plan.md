@@ -125,7 +125,7 @@ Material resources will be based on the personal resources of each team member.
 We are not responsible for the misuse of licenses or the use of these, since it is an educational project, if there is any type of problem, the university should be responsible.
 
 
-Nor has the taxes been added since we have not had time to meet with our business agent
+Neither has the taxes been added since we have not had time to meet with our business agent
 
 #Risk Plan & Contingences
 
