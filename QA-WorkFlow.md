@@ -86,7 +86,7 @@ On this phase of the project and after solving all critical and major bugs we wi
 
 
 
-![](https://drive.google.com/file/d/0B3cZbBRTV1iZTDViQ3FqNldQN1E/view?usp=sharing)
+![](https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/QA_Plan.jpg)
 This is the basic schema of the QA workflow. 
 #
 #
