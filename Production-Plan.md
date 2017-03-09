@@ -113,6 +113,7 @@ As in all the companies of the sector we must know that the most valuable resour
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/budget1.JPG]]
 
 * **Contingence Fund**
+
 [[https://github.com/GangBug/AgeofEmpiresII/blob/04678c3021e661edc9e80f56aec352648e37b5a8/budget%202.JPG]]
 
 Material resources will be based on the personal resources of each team member.
@@ -123,6 +124,8 @@ Material resources will be based on the personal resources of each team member.
 
 We are not responsible for the misuse of licenses or the use of these, since it is an educational project, if there is any type of problem, the university should be responsible.
 
+
+Nor has the taxes been added since we have not had time to meet with our business agent
 
 #Risk Plan & Contingences
 
