@@ -40,6 +40,8 @@ In the trello lie 5 states for the activities:
 * **Obstructed**: Tasks that can not be performed because of the need for another task to be completed before
 * **To Check**: After performing a task is placed in check, the only one that can place the task in finished is the one in charge of QA
 
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Trello.JPG]]
+
 ## Development schedule
 
 The development schedule is given by the milestones required by the investor, in this case adapted to the delivery dates. Some of these have advanced the milestone of ALPHA as the project has a BETA phase.
