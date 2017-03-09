@@ -41,6 +41,8 @@ Do You want to help us in our development? Now you can help us making issues for
 #Index		
 		
 		
+
+
 [**Home**](https://github.com/GangBug/AgeofEmpiresII/wiki/home)  
 
  * [GangBug](https://github.com/GangBug/AgeofEmpiresII/wiki/Home#gangbug)   
@@ -56,13 +58,14 @@ Do You want to help us in our development? Now you can help us making issues for
  * [History](https://github.com/GangBug/AgeofEmpiresII/wiki/General-Analysis#history)  
 
 
-[**Production Plan**](https://github.com/GangBug/AgeofEmpiresII/wiki/Production)
+[**Production Plan**](https://github.com/GangBug/AgeofEmpiresII/wiki/Production-Plan)
 
- * [Executive Summary](https://github.com/GangBug/AgeofEmpiresII/wiki/Production)
+ * [Executive Summary](https://github.com/GangBug/AgeofEmpiresII/wiki/Executive-sumary)
  * [Risks & Contingeces Plan](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#risk-plan--contingences)
  * [Development Planning](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#development-method)
    * [Development Method](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#development-planning)
    * [Development schedule](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#development-schedule)
+   * [Resources Required](https://github.com/GangBug/AgeofEmpiresII/wiki/Production-Plan#resource-requirements)
  * [Time Control](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#time-control)
 
 [**Tech Design Document**](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document)
@@ -73,7 +76,7 @@ Do You want to help us in our development? Now you can help us making issues for
  * [Version List](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document#version-list)
  * [Delivery Method](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document#delivery-method)
 
-[**Game Design Document**]()
+[**Game Design Document**](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document)
 
  * [Introduction]()
   * [Overview]()
@@ -82,14 +85,17 @@ Do You want to help us in our development? Now you can help us making issues for
  * [Gameplay]()
   * [Core Gameplay]()
   * [Gameplay Subsystems]()
-  * [Units]()
-   * [Friendly Units]()
-   * [Hostile Units]()
-  * [Buildings]()
-  * [Resources]()
+    * [Unit creation and control]()
+    * [Resources gathering and management]()
+  * [Mechanics]()
   * [Dynamics]()
   * [Aesthetics]()
+  * [Units]()
+    * [Friendly Units]()
+    * [Hostile Units]()
+  * [Buildings]()
   * [Map]()
+  * [Strategies]()
   * [Core Loop]()
   * [Controls]()
  * [Contingency plans]()
@@ -112,29 +118,22 @@ Do You want to help us in our development? Now you can help us making issues for
    * [Campaign]()
  * [NextPart]()
 
-[**Art Bible**]()
+[**Art Bible**](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible)
 
-   * [part1]()
-   * [part2]()
-   * [part3]()
+   * [Style](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#style)
+   * [References](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#references)
+   * [Organization](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#organization)
+   * [Characters](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#characters)
+   * [Buldings](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#buildings)
+   * [Envioronment](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#environment)
+   * [Animations](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#animations)
+   * [UI](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#ui)
+   * [Fonts](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#fonts)
 
-[**Audio Bible**]()
+[**Audio Bible**](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Bible)
 
-   * [part1]()
-   * [part2]()
-   * [part3]()
+   * [Music](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Bible#music)
+   * [FX](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Bible#fx)
 
-[**Code**](https://github.com/GangBug/AgeofEmpiresII/wiki/Code)
-<ul> 
-<li><a href="https://github.com/GangBug/AgeofEmpiresII/wiki/Tutorial">Tutorial</a></li>
-
-<li><a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI">Render</a></li>
-  <li>
-      <a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI">UI</a>
-      <ul>
-        <li><a href="https://github.com/GangBug/AgeofEmpiresII/wiki/UI-Tutorial">UI Tutorial</a></li>
-      </ul>
-  </li>
-</ul>
 
 ***
