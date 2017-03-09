@@ -2,14 +2,18 @@ Welcome to the AgeofEmpires II:  JIGOKU DO wiki!
 		
 Age of Empires II is a real-time strategy (RTS) video game developed by Ensemble Studios and published by Microsoft. Released in 1999 for the Microsoft Windows and Macintosh operating systems.		
 		
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/I_wall.png]]		
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/I_wall.png]]
 		
-		
-		
-		
+
+Age of Empires: Jigoku is an RTS based on the fact of the GangBug team, The game is based on the conquest of a fort inhabited by demons that terrorize and massacre a village. You must manage the scarce resources that exist on the map, produce all the troops and free the area from these heinous creatures. This Game is for the subject ProjectII on the Bachelor's degree in videogame design and development at the CITM in the Politechnic university of catalonia (Terrassa, Barcelona).
+	
 ##GangBug		
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Logo.png]]		
 		
+This team is formed 
+
+This team is made up of 7 members:
+
 * Adrián Castillo ([adriancl1](https://github.com/adriancl1)) : Code 		
 * Esteban Marín ([estebanmi](https://github.com/estebanmi)) : Team Lead		
 * Carlos Peralta ([SrPerso](https://github.com/SrPerso)) : Management		
