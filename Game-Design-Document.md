@@ -90,7 +90,7 @@ Jigoku Do cuenta con un extenso mapa que explorar poblado con distintos elemento
 *	Arbustos: varia flora menor que poblará el mapa permitiendo al jugador recolectar comida de estos.
 
 ##Dynamics
-Jigoku Do provoca distintos comportamientos en el jugador. En la siguiente tabla vemos estas dinámicas clasificadas por los elementos que las provocan:
+Jigoku Do causes different behaviors in the player. In the following table we see these dynamics classified by the elements that provoke them:
 
 ![Dynamics](https://gyazo.com/c804aa53b2e452839d2e2cacc424f7e5.png)
 
