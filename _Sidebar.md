@@ -89,8 +89,8 @@
 
 [**Audio Bible**](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Bible)
 
-   * [Music]()
-   * [FX]()
+   * [Music](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Bible#music)
+   * [FX](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Bible#fx)
 
 [**Code**](https://github.com/GangBug/AgeofEmpiresII/wiki/Code)
 <ul> 
