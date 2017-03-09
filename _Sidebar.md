@@ -85,13 +85,13 @@
    * [Envioronment](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#environment)
    * [Animations](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#animations)
    * [UI](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#ui)
-   * [Envioronment](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#fonts)
+   * [Fonts](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#fonts)
 
-[**Audio Bible**]()
+[**Audio Bible**](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Bible)
 
-   * [part1]()
-   * [part2]()
-   * [part3]()
+   * [Style](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Bible#style)
+     * [Music]()
+     * [FX]()
 
 [**Code**](https://github.com/GangBug/AgeofEmpiresII/wiki/Code)
 <ul> 
