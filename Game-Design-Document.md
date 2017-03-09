@@ -65,29 +65,29 @@ With the right mouse click once a troop is selected, you can order different tas
 With the left mouse click if it is a basic unit the one that has selected can order the construction / repair of buildings.
 
 ##Aesthetics
-###Personajes
-Jugador1 y Jugador2 (IA)
-###Unidades aliadas
-Tropas con un distintivo color azul.
-###Unidades enemigas
-Tropas demoníacas con un distintivo color rojo.
+###Characters
+Player1 and Player2 (AI)
+###Ally Units
+Troops with a distinguished blue color.
+###Enemy Units
+Demonic troops with a distinguished red color.
 ###HUD
-####Misión actual
-En la esquina superior derecha de la pantalla se mostrará el objetivo actual que debe completar el jugador.
-####Temporizador
-En el centro superior de la pantalla se mostrará el límite de tiempo para completar las tres misiones. 
+####Current Mission
+In the upper right corner of the screen we'll display the current goal that the player needs to achieve.
+####Timer
+In the top of the screen, just in the middle, the time limit to complete the three missions will be displayed.
 ####Minimap
-Mostrará en la esquina inferior derecha una representación a pequeña escala del mapa.
-####Unidad seleccionada
-Situado en la parte central inferior de la pantalla, permite al jugador saber que unidad/unidades tiene seleccionadas en ese momento, así como información de esta (vida, ataque, rango, nombre y civilización). También se mostrará un circulo verde debajo de cada unidad seleccionada.
-####Opciones de la unidad seleccionada
-En la esquina inferior izquierda de la pantalla se enseñará al jugador mediante distintos iconos, con una inherente descripción de cada uno de ellos al pasar el cursos por encima, las distintas tareas y opciones que puede realizar la unidad seleccionada.
-####Entorno
-Jigoku Do cuenta con un extenso mapa que explorar poblado con distintos elementos.
-*	Árboles: distintos tipos de árboles que proveerán al jugador de madera como recurso que pueda emplear.
-*	Montañas: un seguido de montículos que dificultarán y barrerán el paso a las tropas tanto aliadas como enemigas por parte del jugador.
-*	Río: el mapa de Jigoku Do estará dividido en dos mitades por un gran río que irá de norte a sur en posición vertical.
-*	Arbustos: varia flora menor que poblará el mapa permitiendo al jugador recolectar comida de estos.
+The minimap will show a representation of the map on a lower scale, and it will be displayed in the lower right corner of the screen.
+####Selected Unit
+Located in the bottom of the screen, it will let the player know which unit or units are selected, and their respective information (health, attack, range, name and civilization). Every unit currently selected will also have a green circle under it.
+####Options for the selected unit
+In the lower left corner of the screen we'll show the player through different icons (with a description for each of them when you hover over with the cursor), all of the tasks and options for a unit currently selected.
+####Environment
+Jigoku Do has an extensive map to explore populated with all kind of elements.
+*	Trees: Different kinds of trees which will provide the player with wood, a resource that they'll use later.
+*	Mountains: a chain of mounds which will difficult the path for allied and enemy troops alike.
+*	River: the map of Jigoku Do will be divided in two halves by a large river which will go from north to south in a  vertical position.
+*	Bushes: some minor flora that will allow the player to harvest food out of it.
 
 ##Dynamics
 Jigoku Do causes different behaviors in the player. In the following table we see these dynamics classified by the elements that provoke them:
