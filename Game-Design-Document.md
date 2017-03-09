@@ -85,6 +85,6 @@ Jigoku Do cuenta con un extenso mapa que explorar poblado con distintos elemento
 
 ##Dynamics
 Jigoku Do provoca distintos comportamientos en el jugador. En la siguiente tabla vemos estas dinámicas clasificadas por los elementos que las provocan:
-![Dynamics](https://gyazo.com/c804aa53b2e452839d2e2cacc424f7e5)
+![Dynamics](https://gyazo.com/c804aa53b2e452839d2e2cacc424f7e5.png)
 
 
