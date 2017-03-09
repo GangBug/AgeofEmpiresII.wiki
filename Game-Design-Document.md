@@ -71,17 +71,17 @@ Tropas con un distintivo color azul.
 ###UNIDADES ENEMIGAS
 Tropas demoníacas con un distintivo color rojo.
 ###HUD
-####MISIÓN ACTUAL (OBJETIVO)
+####Misión actual
 En la esquina superior derecha de la pantalla se mostrará el objetivo actual que debe completar el jugador.
-####TEMPORIZADOR
+####Temporizador
 En el centro superior de la pantalla se mostrará el límite de tiempo para completar las tres misiones. 
-####MINIMAPA
+####Minimap
 Mostrará en la esquina inferior derecha una representación a pequeña escala del mapa.
-####UNIDAD SELECCIONADA
+####Unidad seleccionada
 Situado en la parte central inferior de la pantalla, permite al jugador saber que unidad/unidades tiene seleccionadas en ese momento, así como información de esta (vida, ataque, rango, nombre y civilización). También se mostrará un circulo verde debajo de cada unidad seleccionada.
-####OPCIONES DE LA UNIDAD SELECCIONADA
+####Opciones de la unidad seleccionada
 En la esquina inferior izquierda de la pantalla se enseñará al jugador mediante distintos iconos, con una inherente descripción de cada uno de ellos al pasar el cursos por encima, las distintas tareas y opciones que puede realizar la unidad seleccionada.
-####ENTORNO
+####Entorno
 Jigoku Do cuenta con un extenso mapa que explorar poblado con distintos elementos.
 *	Árboles: distintos tipos de árboles que proveerán al jugador de madera como recurso que pueda emplear.
 *	Montañas: un seguido de montículos que dificultarán y barrerán el paso a las tropas tanto aliadas como enemigas por parte del jugador.
