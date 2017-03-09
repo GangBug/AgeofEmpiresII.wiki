@@ -36,7 +36,7 @@ For AI enemies and their corresponding game elements, we use as main reference "
 <p>The extraction of the sprites used by the game will always be in ".png" format and will be uploaded to the project's "Github" repository.</p>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/06.png]]
 
-<h3>Order y nomenclature</h3>
+<h3>Order and nomenclature</h3>
 <p>The sprites are sorted according to the following folder structure:</p>
 <ul>
     <li>Environment</li>
