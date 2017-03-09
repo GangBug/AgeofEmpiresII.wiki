@@ -176,7 +176,7 @@ Enemies controlled by AI. Being demons they must have a humanoid look but they l
 
 <h3>Tower</h3>
 <p>This building stands out for being slender. You need to have open space in the upper part so that you can control the entire area around you.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/39.png]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/39.jpg]]
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/40.jpg]]
 
 <h2>Environment</h2>
