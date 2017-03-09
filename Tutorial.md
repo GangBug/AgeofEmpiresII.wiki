@@ -24,9 +24,12 @@ Al codi s'ha d'afegir la textura (png) al Start de M_Animation i al SetUnit d'An
 <hr>
 <h2>Entity system</h2>
 <p>
-TODO:
-
+La idea d'aquest sistema és tenir una classe mare de la qual hereta qualsevol cosa que es vulgui posar a l'escena per tal d'aprofitar el polimorfisme. D'aquesta manera si es necessita una classe per fer qualsevol cosa que vagi a l'escena, aquesta hereta de Entity la qual disposa de funcionalitat que facilitarà la feina i té varis mètodes virtuals que pots sobreescriure.
+Quan vulguis afegir funcionalitat per crear instàncies de la teva nova classe mira com es fa en el entity manager per tal d'assegurar-te que ho fas com cal.
 </p>
+
+
+
 <hr>
 <h3>
 <b>Advertencies!</b>
