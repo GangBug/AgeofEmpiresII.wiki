@@ -1,5 +1,18 @@
 #Production Plan
-(Work in progress)
+
+
+The agile Scrum method will be used in this project, with the aim of providing flexibility in production.
+
+The development is based on 10 work periods (Sprints), in each of them two serious meetings will be held weekly and meetings of the entire team will be held daily to find out how they are doing the work.
+
+The development will focus on five playable versions each will be established as a milestone.
+
+* **Production Docs & Pitch Presentation** - [Monday 9-March-2017]
+* **Vertical Slide V-0.2** - [Friday 7-April-2017] 
+* **Pre-Alpha V-0.3** - [Monday 24-April-2017] 
+* **Alpha.V-0.5** - [Monday 8-May-2017] 
+* **Beta.V-0.7** - [Friday 19-May-2017] 
+* **Gold V-1.0** -[Monday 29-May-2017] 
 
 You can look the Production plan  [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Production-Plan)
 
