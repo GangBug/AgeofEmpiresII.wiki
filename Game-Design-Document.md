@@ -83,7 +83,8 @@ Jigoku Do cuenta con un extenso mapa que explorar poblado con distintos elemento
 *	Río: el mapa de Jigoku Do estará dividido en dos mitades por un gran río que irá de norte a sur en posición vertical.
 *	Arbustos: varia flora menor que poblará el mapa permitiendo al jugador recolectar comida de estos.
 
-
-
+##Dynamics
+Jigoku Do provoca distintos comportamientos en el jugador. En la siguiente tabla vemos estas dinámicas clasificadas por los elementos que las provocan:
+![Dynamics](https://gyazo.com/c804aa53b2e452839d2e2cacc424f7e5)
 
 
