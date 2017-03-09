@@ -116,5 +116,20 @@ Y de las siguientes unidades:
 *	Knight -> Stable.
 *	Monk -> Monastery.
 
+##Buildings
+###Town Center
+![Town Center](http://vignette1.wikia.nocookie.net/ageofempires/images/b/b7/Towncenteraoe2expansions.PNG/revision/latest?cb=20161223200217.png)
+###Barracks
+![Barracks](http://vignette3.wikia.nocookie.net/ageofempires/images/9/91/Barracks_hd.PNG/revision/latest?cb=20161224131650.png)
+###Archery Range
+![Archery Range](http://vignette2.wikia.nocookie.net/ageofempires/images/6/64/Archery_ranges_hd.PNG/revision/latest?cb=20161224132750.png)
+###Stable
+![Stable](http://vignette1.wikia.nocookie.net/ageofempires/images/5/5c/Stablehd.png/revision/latest?cb=20170108075823.png)
+###Monastery
+![Monastery](http://vignette2.wikia.nocookie.net/ageofempires/images/6/6d/Monasteries.PNG/revision/latest?cb=20161223202558.png)
+###Mining Camp
+![Mining Camp](http://vignette2.wikia.nocookie.net/ageofempires/images/4/4d/Mining_camp_hd.PNG/revision/latest?cb=20161224030213.png)
+###Lumber Camp
+![Lumber Camp](https://gyazo.com/f81feb705e789dd3b34fd5afa10ac265.png)
 
 
