@@ -38,6 +38,7 @@ The main objective of AoE 2: Jigoku Do is to complete each quest successfully. I
 Toda la jugabilidad de Jigoku Do se basa en dos sistemas:
 *	Creación y control de unidades.
 *	Recolección de recursos.
+
 ###Unit creation and management
 El jugador tendrá la capacidad de controlar sus tropas. Para ejercer dicho control primero seleccionará y después ordenará movimiento o ataque.
 *	Mover: todas las tropas tendrán la capacidad de moverse en ambos ejes X y Y. (esto parece q sea que van por el raíl X y el Y)
@@ -55,10 +56,13 @@ Para recolectar recursos deberá disponer de una basic unit (campesino) y de un 
 
 ##Mechanics
 The player will interact with the entire game though two elements. Mouse and a Keyboard.
+
 ###Cursor
 Principal elemento de interacción jugador-juego mediante el que podrá seleccionar unidades y edificios. La jugabilidad está basada en el RTS original Age of Empires 2.
+
 ###Seleccionar
 En ambos ejes el jugador podrá seleccionar manteniendo clic del botón izquierdo.
+
 ###Ordenar
 Con el clic derecho del ratón una vez seleccionada una tropa podrá ordenar que realice distintas tareas: construcción, recolección, moverse y atacar.
 Con el clic izquierdo del ratón si es una unidad básica la que tiene seleccionada podrá ordenarle la construcción/ reparación de edificios.
