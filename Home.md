@@ -10,8 +10,6 @@ Age of Empires: Jigoku is an RTS based on the fact of the GangBug team, The game
 ##GangBug		
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Logo.png]]		
 		
-This team is formed 
-
 This team is made up of 7 members:
 
 * Adrián Castillo ([adriancl1](https://github.com/adriancl1)) : Code 		
