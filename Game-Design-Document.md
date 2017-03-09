@@ -18,3 +18,19 @@ These following concepts will be the base of Jigoku Do:
 *	Strong Setting: Samurais vs Demons
 *	Hardcore: Strong learning curve. Previous experience in RTS games highly recommended.
 *	Replayable: Each game differs from the previous one. Multiple winning strategies.
+
+#Gameplay
+##Core Gameplay
+OBJECTIVES:
+El principal objetivo de AoE 2: Jigoku Do es completar cada mission de una manera exitosa. Para ello el jugador deberá usar su ingenio para crear nuevas estrategias que se adapten al entorno y al enemigo usando sus tropas aliadas y los recursos naturales que ofrece el mapa.
+•	Pequeños: Derrotar unidades
+o	(Recompensa tangible: eliminar unidad enemiga) 
+o	(Recompensa intangible: Sonido de muerte) 
+•	Medianos: Completar misión
+o	(Recompensa tangible: cambio de escenario) 
+o	(Recompensa intangible: cambio de música) 
+•	Grandes: Completar campaña
+o	(Recompensa tangible: derrotar al jefe enemigo) 
+o	(Recompensa intangible: Sonido de muerte, música de victoria) 
+
+
