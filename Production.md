@@ -25,7 +25,9 @@ Around the methodology of work that we are going to use we will focus on the met
 We will also make a daily meeting in our curse channel, where we will try the three questions:
 
 •	What have I done since the last meeting?
+
 •	What am I going to do from this moment on?
+
 •	What do I need or will need (both material and human resources)?
 
 ## Development schedule
