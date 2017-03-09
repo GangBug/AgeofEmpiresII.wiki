@@ -24,7 +24,10 @@ Around the methodology of work that we are going to use we will focus on the met
 
 We will also make a daily meeting in our curse channel, where we will try the three questions:
 
-(Work in progress)
+•	What have I done since the last meeting?
+•	What am I going to do from this moment on?
+•	What do I need or will need (both material and human resources)?
+
 ## Development schedule
 
 The development schedule is given by the milestones required by the investor, in this case adapted to the delivery dates. Some of these have advanced the milestone of ALPHA as the project has a BETA phase.
