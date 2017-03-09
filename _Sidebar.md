@@ -39,7 +39,7 @@
   * [Overview](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#overview)
   * [Our Vision](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#our-vision)
   * [Game Pillars](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#game-pillars)
-  * [References]()
+  * [References](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#references)
  * [Gameplay](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#gameplay)
   * [Core Gameplay](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#core-gameplay)
   * [Gameplay Subsystems](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#gameplay-subsystems)
