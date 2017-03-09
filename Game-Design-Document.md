@@ -92,7 +92,7 @@ Jigoku Do has an extensive map to explore populated with all kind of elements.
 ##Dynamics
 Jigoku Do causes different behaviors in the player. In the following table we see these dynamics classified by the elements that provoke them:
 
-![Dynamics](https://gyazo.com/c804aa53b2e452839d2e2cacc424f7e5.png)
+![Dynamics](https://gyazo.com/df02351b82d7101cb6f5855cb2e0bde9.png)
 
 ## Units
 ###Friendly Units
@@ -114,7 +114,7 @@ Remote unit with fast but weak shooting rate against enemy attacks due to poor h
 
 Strongest and expensive troop of the Japanese army. Fast and effective against both melee and ranged enemies.
 ###Hostile Units
-![Hostile Units](https://gyazo.com/dcffea9efcb1fd13696c33582388765b.png)
+![Hostile Units](https://gyazo.com/9e4c9dfef0c4cce8d7e3f98ba7dbd5ac.png)
 ####Final Boss
 ![Shiryo](https://gyazo.com/2cf14505ac0b3dd559ee1a1d281c2f02.png)
 
