@@ -51,7 +51,7 @@ There are no releases of our game as of yet, but we hope to be able to follow th
 * **V0.3(Pre-Alpha)**:    
   UI menu done.    
   First mission almost finished.   
-  Villagers, Samurai, Knight and Archer included. 
+  Villagers, Samurai, Knight and Archer included.     
   Zerglings included.       
   Resource system.   
   Town center, barracks, stable and towers included.
@@ -60,7 +60,7 @@ There are no releases of our game as of yet, but we hope to be able to follow th
   Almost every building fully functionable.    
   Dialogues.    
   Second mission.  
-  Demons included. 
+  Demons included.    
   Full map.
 * **V0.7B(Beta)**:    
   All missions including dialogues.     
