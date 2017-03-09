@@ -164,4 +164,10 @@ Y de las siguientes unidades:
 *	Monk -> Monastery.
 
 #Contingency plans
-CP
+Jikogu Do counts with a followed of Contingency Plans; In order of priority:
+
+* Remove the ranged demon.
+* Eliminate the first mission.
+* Remove the upper demon.
+* Eliminate the Knight and the Stable.
+* Remove the Archer and the Archery Range.
