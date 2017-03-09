@@ -32,9 +32,11 @@ You can look the Tech Design Document [**Here**](https://github.com/GangBug/Ageo
 
 #Art Bible
 The art bible describes all the artistic features of the game. What styles, sizes, colors, programs, formats ... must be used. References for creating new art are also detailed.    
+
 You can look the Art Bible [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible)
 #Audio Bible
 The audio bible describes all the music and sounds that will be used in the game, including when they will have to be played.     
+
 You can look the Audio Bible [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Bible)
 #QA WorkFlow
 (Work in progress)
