@@ -111,20 +111,27 @@ They are the most contrasted elements of the game to be able to differentiate th
 
 <h4>Samurai</h4>
 <p>Unit looks like a normal soldier, with protections and katana. More powerful than they seem.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/13.png|width=52px|height=90px]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/14.jpg]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/13.png|width=52px|height=90px]]
+<p> </p>
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/14.jpg]]
 
 <h4>Archer</h4>
 <p>Soldier with bow, without armor.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/15.png|width=98px|height=102px]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/16.jpg]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/15.png|width=98px|height=102px]]
+<p> </p>
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/16.jpg]]
 
 <h4>Knight</h4>
 <p>Powerful soldier on horseback with armor.</p>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/17.png|width=72px|height=168px]]
+<p> </p>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/18.jpg]]
 
 <h4>Monk</h4>
 <p>Slow and weak unit with cloth clothes, but with magical healing power.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/19.png|width=46px|height=90px]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/20.jpg]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/19.png|width=46px|height=90px]]
+<p> </p>
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/20.jpg]]
 
 <h3>Enemy units</h3>
 <p>
@@ -133,15 +140,21 @@ Enemies controlled by AI. Being demons they must have a humanoid look but they l
 
 <h4>Vile child</h4>
 <p>Small demons and not very strong. Annoying by their amount.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/21.png]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/22.jpg]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/21.png]]
+<p> </p>
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/22.jpg]]
 
 <h4>Andariel</h4>
 <p>Demons powerful but a little slow. Bigger than the rest.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/23.png]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/24.jpg]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/23.png]]
+<p> </p>
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/24.jpg]]
 
 <h4>Balrog - Boss</h4>
 <p>The most powerful demon and chief of all demons. With a formidable appearance because of its great size and strength.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/25.png]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/26.jpg]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/25.png]]
+<p> </p>
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/26.jpg]]
 
 <h3>Size comparative</h3>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/25b.png]]
