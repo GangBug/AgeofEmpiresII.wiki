@@ -1,5 +1,6 @@
 #Production Plan
 (Work in progress)
+
 You can look the Production plan  [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Production-Plan)
 
 
@@ -24,6 +25,10 @@ You can look the Tech Design Document [**Here**](https://github.com/GangBug/Ageo
 (Work in progress)
 #QA WorkFlow
 (Work in progress)
+
+You can look the QA WorkFlow  [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow)
+
 #User Interface Plan
 (Work in progress)
 
+You can look the User Interface Plan [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow)
