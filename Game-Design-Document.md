@@ -92,6 +92,13 @@ Jigoku Do cuenta con un extenso mapa que explorar poblado con distintos elemento
 Jigoku Do provoca distintos comportamientos en el jugador. En la siguiente tabla vemos estas dinámicas clasificadas por los elementos que las provocan:
 ![Dynamics](https://gyazo.com/c804aa53b2e452839d2e2cacc424f7e5.png)
 
+## Units
+###Friendly Units
+![Friendly Units](https://gyazo.com/8392be21b2557ad7038c623eca6d40ab.png)
+###Hostile Units
+![Hostile Units](https://gyazo.com/e93b08e3753dbee973bed46699ad9abc.png)
+####Final Boss
+Explanation.
 ##Controls
 Jigoku Do requiere de un teclado y ratón para jugar. 
 ###Mouse
