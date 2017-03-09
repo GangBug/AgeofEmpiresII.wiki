@@ -40,8 +40,6 @@ Do You want to help us in our development? Now you can help us making issues for
 		
 #Index		
 		
-		
-
 
 [**Home**](https://github.com/GangBug/AgeofEmpiresII/wiki/home)  
 
@@ -78,27 +76,26 @@ Do You want to help us in our development? Now you can help us making issues for
 
 [**Game Design Document**](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document)
 
- * [Introduction]()
-  * [Overview]()
-  * [Our Vision]()
-  * [Game Pillars]()
- * [Gameplay]()
-  * [Core Gameplay]()
-  * [Gameplay Subsystems]()
-    * [Unit creation and control]()
-    * [Resources gathering and management]()
-  * [Mechanics]()
-  * [Dynamics]()
-  * [Aesthetics]()
-  * [Units]()
-    * [Friendly Units]()
-    * [Hostile Units]()
-  * [Buildings]()
-  * [Map]()
-  * [Strategies]()
-  * [Core Loop]()
-  * [Controls]()
- * [Contingency plans]()
+ * [Introduction](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#introduction)
+  * [Overview](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#overview)
+  * [Our Vision](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#our-vision)
+  * [Game Pillars](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#game-pillars)
+ * [Gameplay](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#gameplay)
+  * [Core Gameplay](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#core-gameplay)
+  * [Gameplay Subsystems](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#gameplay-subsystems)
+    * [Unit creation and control](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#unit-creation-and-management)
+    * [Resources gathering and management](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#resources-gathering-and-management)
+  * [Mechanics](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#mechanics)
+  * [Dynamics](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#dynamics)
+  * [Aesthetics](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#aesthetics)
+  * [Units](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#units)
+    * [Friendly Units](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#friendly-units)
+    * [Hostile Units](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#hostile-units)
+  * [Buildings](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#buildings)
+  * [Map](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#map)
+  * [Core Loop](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#core-loop)
+  * [Controls](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#controls)
+ * [Contingency plans](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document#contingency-plans)
 
 [**Quality Assurance WorkFlow**](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow)
 
@@ -134,6 +131,8 @@ Do You want to help us in our development? Now you can help us making issues for
 
    * [Music](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Bible#music)
    * [FX](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Bible#fx)
+
+
 
 
 ***
