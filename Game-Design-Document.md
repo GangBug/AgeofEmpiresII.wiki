@@ -92,4 +92,21 @@ Jigoku Do cuenta con un extenso mapa que explorar poblado con distintos elemento
 Jigoku Do provoca distintos comportamientos en el jugador. En la siguiente tabla vemos estas dinámicas clasificadas por los elementos que las provocan:
 ![Dynamics](https://gyazo.com/c804aa53b2e452839d2e2cacc424f7e5.png)
 
+##Controls
+Jigoku Do requiere de un teclado y ratón para jugar. 
+###Mouse
+Con el ratón el jugador podrá seleccionar y comandar unidades de la misma manera que los edificios amigables.
+###Keyboard
+El teclado dispondrá de atajos rápidos predefinidos para las órdenes:
+*	ESC: Pausa y Menú de juego.
+###Shortcuts
+![Shortcuts](https://gyazo.com/66baf5c565395e3830efb0e9b7f04431.png)
+Y de las siguientes unidades:
+*	Villager -> Town Center.
+*	Warrior -> Samurais.
+*	Archer -> Archery.
+*	Knight -> Stable.
+*	Monk -> Monastery.
+
+
 
