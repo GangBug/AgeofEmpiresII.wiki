@@ -36,6 +36,7 @@
 
  * [Introduction]()
   * [Overview]()
+  * [Our Vision]()
   * [Game Pillars]()
  * [Gameplay]()
   * [Core Gameplay]()
