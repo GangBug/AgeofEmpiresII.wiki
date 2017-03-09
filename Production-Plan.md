@@ -109,24 +109,16 @@ As in all the companies of the sector we must know that the most valuable resour
 ###Budget
 
 
- {| Personnel | Mensual Cost | Time  |Total Cost
 
----|---|---|---
 
- Lead| 3000€ | x3  | 9000€
-
- Management | 3001€ | x3  | 9003€
-
- Lead Programmer | 2700€ | x3  | 8100€
-
- UI Programmer |2000 | x3 |6000€
-
- Lead Artist | 2000 | x3 |6000€
-
- Designer | 2102 | x3  | 6306€
-
- QA | 1000€ | x3 | 3000€
-
+ {| Personnel | Mensual Cost | Time  |Total Cost|-
+ Lead| 3000€ | x3  | 9000€|-
+ Management | 3001€ | x3  | 9003€|-
+ Lead Programmer | 2700€ | x3  | 8100€|-
+ UI Programmer |2000 | x3 |6000€|-
+ Lead Artist | 2000 | x3 |6000€|-
+ Designer | 2102 | x3  | 6306€|-
+ QA | 1000€ | x3 | 3000€|-
 ---|---|Total| 47409€|}
 
 
