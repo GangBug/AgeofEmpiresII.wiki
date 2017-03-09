@@ -79,6 +79,12 @@
    * [References](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#references)
    * [Organization](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#organization)
    * [Characters](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#characters)
+   * [Buldings](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#buildings)
+   * [Envioronment](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#environment)
+   * [Animations](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#animations)
+   * [UI](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#ui)
+   * [Envioronment](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#fonts)
+
 [**Audio Bible**]()
 
    * [part1]()
