@@ -46,7 +46,12 @@ El jugador tendrá la opción de crear más tropas en los edificios pertinentes 
 El jugador aprende el funcionamiento del juego (reglas, objetivos y recompensas) por ensayo y error, y sobre todo por experiencia previa si ha jugado al género o es un antiguo jugador de AoE. No existe ningún tipo de tutorial o guía a excepción de lo ofrecido en GitHub. 
 
 ###Resources gathering and management
-Test
+El terreno ofrece al jugador una serie de recursos limitados que administrará para completar las misiones de la mejor manera.
+Para recolectar recursos deberá disponer de una basic unit (campesino) y de un centro de recolecta de recursos para cada recurso:
+*	Lumber Mill: Madera
+*	Mine: Oro
+*	Farm: Comida
+
 
 ##Mechanics
 The player will interact with the entire game though two elements. Mouse and a Keyboard.
