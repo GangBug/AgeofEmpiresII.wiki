@@ -106,8 +106,9 @@ Con el ratón el jugador podrá seleccionar y comandar unidades de la misma mane
 ###Keyboard
 El teclado dispondrá de atajos rápidos predefinidos para las órdenes:
 *	ESC: Pausa y Menú de juego.
+
 ###Shortcuts
-![Shortcuts](https://gyazo.com/66baf5c565395e3830efb0e9b7f04431.png)
+![Shortcuts](https://gyazo.com/ed0f9f021555341f43dfaaa828b75d20.png)
 Y de las siguientes unidades:
 *	Villager -> Town Center.
 *	Warrior -> Samurais.
