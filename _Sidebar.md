@@ -73,7 +73,7 @@
    * [Campaign]()
  * [NextPart]()
 
-[**Art Bible**]()
+[**Art Bible**](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible)
 
    * [part1]()
    * [part2]()
