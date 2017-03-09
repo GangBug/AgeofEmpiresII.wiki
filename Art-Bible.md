@@ -105,7 +105,7 @@ They are the most contrasted elements of the game to be able to differentiate th
 
 <h4>Villager</h4>
 <p>Simple villagers in cloth robes, weak in appearance.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/11.png|width=22px|height=34px]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/11.png|width=34px|height=74px]]
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/12.jpg]]
 
 <h4>Samurai</h4>
