@@ -50,7 +50,7 @@
   * [Map]()
   * [Core Loop]()
   * [Controls]()
-* [Contingency plans]()
+ * [Contingency plans]()
 
 [**Quality Assurance WorkFlow**](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow)
 
