@@ -130,6 +130,6 @@ Y de las siguientes unidades:
 ###Mining Camp
 ![Mining Camp](http://vignette2.wikia.nocookie.net/ageofempires/images/4/4d/Mining_camp_hd.PNG/revision/latest?cb=20161224030213.png)
 ###Lumber Camp
-![Lumber Camp](https://gyazo.com/f81feb705e789dd3b34fd5afa10ac265.png)
+![Lumber Camp](http://vignette1.wikia.nocookie.net/ageofempires/images/a/a1/Lumbercamps_hd.PNG/revision/latest?cb=20161224024630.png)
 
 
