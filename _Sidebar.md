@@ -42,7 +42,7 @@
  * [Gameplay]()
   * [Core Gameplay]()
   * [Gameplay Subsystems]()
-    * [Unit creation and control]()
+    * [Unit creation and management]()
     * [Resources gathering and management]()
   * [Mechanics]()
   * [Dynamics]()
