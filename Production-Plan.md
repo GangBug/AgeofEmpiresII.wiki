@@ -112,6 +112,7 @@ As in all the companies of the sector we must know that the most valuable resour
  Personnel | Mensual Cost | Time  |Total Cost
 
 ---|---|---|---
+
  Lead| 3000€ | x3  | 9000€
 
  Management | 3001€ | x3  | 9003€
