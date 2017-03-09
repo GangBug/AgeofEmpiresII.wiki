@@ -76,7 +76,7 @@ P.E .: For the sprites of the red samurai, a folder would be created inside the 
 <p>
     The camera will be put in bird’s-eye view format this allows to have the control of the troops and the surroundings. It will show an axonometric perspective, in this case the dimetric projection with the horizontal axes at tan-1(0.5) ≈ 26.565° from the horizontal line.
 </p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/07.jpg]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/07.jpg|align=center]]
 
 <h2>Colours</h2>
 <p>
@@ -88,7 +88,7 @@ P.E .: For the sprites of the red samurai, a folder would be created inside the 
 <p>
     The color palette used to differentiate the units is as follows:
 </p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/10b.png|width=400px|height=50px|align=center]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/10b.png|align=center|width=400px|height=50px]]
 <p>
     As you can see it has a contrast with the color palettes that were used in the previous images very high.
 </p>
@@ -105,12 +105,12 @@ They are the most contrasted elements of the game to be able to differentiate th
 
 <h4>Villager</h4>
 <p>Simple villagers in cloth robes, weak in appearance.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/11.png]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/11.png|width=110px|height=170px]]]
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/12.jpg]]
 
 <h4>Samurai</h4>
 <p>Unit looks like a normal soldier, with protections and katana. More powerful than they seem.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/13.png]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/14.jpg]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/13.png|width=260px|height=450px]]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/14.jpg]]
 
 <h4>Archer</h4>
 <p>Soldier with bow, without armor.</p>
