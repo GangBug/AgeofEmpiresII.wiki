@@ -131,6 +131,8 @@ You can look the formulary [**Here**](https://goo.gl/forms/chIBrNGgO7xpiRIY2)
 
 After answer this, the google form is vinculed to a Google sheets, where the time is counted with algorithms and its calculated  every second that the team member invest. its calculated the ratio (Estimated time - Real time).
 
+[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/P_Calculation.JPG]
+
 You can look the Time sheet [**Here**](https://drive.google.com/open?id=1bdDWR9hMv14L4LKK-4zAMAalntJYR5GhmfuBbgMUSd8)
 
 
