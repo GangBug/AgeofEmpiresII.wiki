@@ -34,38 +34,38 @@ The main objective of AoE 2: Jigoku Do is to complete each quest successfully. I
  *	Tangible Reward: Defeat the enemy final Boss.
  *	Intangible Reward: Death sound and victory music.
 
-##Gameplay Subsystems
-Toda la jugabilidad de Jigoku Do se basa en dos sistemas:
-*	Creación y control de unidades.
-*	Recolección de recursos.
+## Gameplay Subsystems
+All the gameplay of Jigoku Do is based on two systems:
+* Creation and control of units.
+* Collection of resources.
 
-###Unit creation and management
-El jugador tendrá la capacidad de controlar sus tropas. Para ejercer dicho control primero seleccionará y después ordenará movimiento o ataque.
-*	Mover: todas las tropas tendrán la capacidad de moverse en ambos ejes X y Y. (esto parece q sea que van por el raíl X y el Y)
-*	Atacar: Las tropas tendrán la capacidad de atacar a cualquier unidad enemiga a su alcance. 
-El jugador tendrá la opción de crear más tropas en los edificios pertinentes a cambio de los recursos necesarios.
+Unit creation and management
+The player will have the ability to control his troops. To exert such control, he will first select and then command movement or attack.
+* Move: all troops will have the ability to move on a 2d plane which will contain all elements of the game.
+* Attack: The troops will have the ability to attack any enemy unit within reach.
+The player will have the option to create more troops in the relevant buildings in exchange for the necessary resources.
 
-El jugador aprende el funcionamiento del juego (reglas, objetivos y recompensas) por ensayo y error, y sobre todo por experiencia previa si ha jugado al género o es un antiguo jugador de AoE. No existe ningún tipo de tutorial o guía a excepción de lo ofrecido en GitHub. 
+The player learns the functioning of the game (rules, goals and rewards) by trial and error, and above all by previous experience if he has played the genre or is a former AoE player. There is no tutorial or guide except GitHub.
 
-###Resources gathering and management
-El terreno ofrece al jugador una serie de recursos limitados que administrará para completar las misiones de la mejor manera.
-Para recolectar recursos deberá disponer de una basic unit (campesino) y de un centro de recolecta de recursos para cada recurso:
-*	Lumber Mill: Madera
-*	Mine: Oro
-*	Farm: Comida
+### Resources gathering and management
+The terrain offers the player a number of limited resources that he will manage to complete the missions in the best way.
+To collect resources, you must have a basic unit (peasant) and a resource collection center for each resource:
+* Lumber Mill: Wood
+* Mine: Gold
+* Farm: Food
 
-##Mechanics
-The player will interact with the entire game though two elements. Mouse and a Keyboard.
+## Mechanics
+The player will interact with the entire game through two elements. Mouse and a Keyboard.
 
 ###Cursor
-Principal elemento de interacción jugador-juego mediante el que podrá seleccionar unidades y edificios. La jugabilidad está basada en el RTS original Age of Empires 2.
+Main player-game interaction element through which you can select units and buildings. The gameplay is based on the original RTS Age of Empires 2.
 
-###Seleccionar
-En ambos ejes el jugador podrá seleccionar manteniendo clic del botón izquierdo.
+###Select
+In both axes the player can select by holding down the left button.
 
-###Ordenar
-Con el clic derecho del ratón una vez seleccionada una tropa podrá ordenar que realice distintas tareas: construcción, recolección, moverse y atacar.
-Con el clic izquierdo del ratón si es una unidad básica la que tiene seleccionada podrá ordenarle la construcción/ reparación de edificios.
+###Order
+With the right mouse click once a troop is selected, you can order different tasks: building, collecting, moving and attacking.
+With the left mouse click if it is a basic unit the one that has selected can order the construction / repair of buildings.
 
 ##Aesthetics
 ###Personajes
