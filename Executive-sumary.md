@@ -1,3 +1,7 @@
+#Production Plan
+(Work in progress)
+
+
 #Game Design Document
 
 In this document we find the bases of Game design with which you must against the game. At all times of development will follow the format of this document, if there is any doubt you should contact our designer.
@@ -22,4 +26,3 @@ You can look the Tech Design Document [**Here**](https://github.com/GangBug/Ageo
 #User Interface Plan
 (Work in progress)
 
-#Production Plan
