@@ -32,7 +32,7 @@
  * [Version List](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document#version-list)
  * [Delivery Method](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document#delivery-method)
 
-[**Game Design Document**]()
+[**Game Design Document**](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document)
 
  * [Introduction]()
   * [Overview]()
