@@ -112,7 +112,12 @@ Jigoku Do provoca distintos comportamientos en el jugador. En la siguiente tabla
 ###Hostile Units
 ![Hostile Units](https://gyazo.com/dcffea9efcb1fd13696c33582388765b.png)
 ####Final Boss
-Explanation.
+![Shiryo](https://gyazo.com/2cf14505ac0b3dd559ee1a1d281c2f02.png)
+Our final boss will consist of three different mechanics:
+* He will spin around himself dealing 50 HP damage to everything around 3 tiles around him.
+* Every time he looses 8% of his HP he will spit fire in a front line (2x10 tiles).
+* Every  12 seconds he will spawn between 8 to 12 Zerglings.
+This Final Boss will have a total of 2000 HP. And won't follow the player outside his chamber, if the player goes outside the boss will go back to his initial position and restore full health.
 
 ##Buildings
 ###Town Center
