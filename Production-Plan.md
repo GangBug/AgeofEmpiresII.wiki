@@ -108,15 +108,11 @@ As in all the companies of the sector we must know that the most valuable resour
 
 
 
-| Personnel       | Mensual Cost | Time  |Total Cost|
-|: ------------- :|:-------------:|: -----:|: -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
 
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
+
+ Personnel | Mensual Cost | Time  |Total Cost
+--- | --- | --- | ---
+
 1 | 2 | 3
 
 
