@@ -32,7 +32,7 @@ For AI enemies and their corresponding game elements, we use as main reference "
 
 <h3>Formats</h3>
 <p>The files with which the sprites are worked will be in the format ".psd", uploaded to the "Google Drive" folder of the project.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/05.jpg]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/05.jpg|width=100px|height=100px]]
 <p>The extraction of the sprites used by the game will always be in ".png" format and will be uploaded to the project's "Github" repository.</p>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/06.png]]
 
