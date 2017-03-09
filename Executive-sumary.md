@@ -1,1 +1,15 @@
-Aqui va un resumen breve sin tecnicismos
+
+
+
+#GDD
+(Work in progress)
+In this document we find the bases of Game design with which you must against the game. At all times of development will follow the format of this document, if there is any doubt you should contact our designer.
+
+You can look the Game Design Document [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Game-Design-Document)
+
+#TDD
+(Work in progress)
+The TDD is a document similar to the GDD, while the GDD focuses on how the game will work, the TDD explains how it will implement such functionality.
+Any doubts about the content of this document should be communicated to our Lead Programmer.
+
+You can look the Tech Design Document [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document)
