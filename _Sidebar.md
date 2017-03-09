@@ -6,6 +6,9 @@
  * [Info & Links ](https://github.com/GangBug/AgeofEmpiresII/wiki/Home#info)  
  * [Index ](https://github.com/GangBug/AgeofEmpiresII/wiki#index)  
 
+[**General Analysis**](https://github.com/GangBug/AgeofEmpiresII/wiki/GAnalysis)
+
+
 [**Production Plan**](https://github.com/GangBug/AgeofEmpiresII/wiki/Production)
 
  * [Executive Summary](https://github.com/GangBug/AgeofEmpiresII/wiki/Production)
