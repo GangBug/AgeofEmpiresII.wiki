@@ -51,6 +51,7 @@
     * [Hostile Units]()
   * [Buildings]()
   * [Map]()
+  * [Strategies]()
   * [Core Loop]()
   * [Controls]()
  * [Contingency plans]()
