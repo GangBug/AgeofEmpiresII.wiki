@@ -153,4 +153,5 @@ Y de las siguientes unidades:
 *	Knight -> Stable.
 *	Monk -> Monastery.
 
-
+#Contingency plans
+CP
