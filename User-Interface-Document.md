@@ -64,7 +64,7 @@ Three buttons, back goes to the main menu, start beggins the mission and load an
 </ul>
 <b>Resume of the mission</b>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/achivements.jpg]]
-Here are displayed the final statistics.
+Here are displayed the final statistics.<br>
 <b>Options</b>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/options.PNG]]
-Here will go some options to configure the game. <b>BUT</b> config will be cutoff if the production goes long and there is no more time to finish the project.
+Here will go some options to configure the game. <b>BUT</b> config will be cutoff if the production goes long and there is no more time to finish the project.<br>
