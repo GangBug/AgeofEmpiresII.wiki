@@ -142,7 +142,9 @@ Explanation.
 ![Fortress](https://gyazo.com/d057a5510e8cf73433a14606b71981bf.jpg)
 
 ##Core Loop
-Core Loop
+En Jigoku Do el loop principal durará entre 10 y 20 minutos. Consiste en una ronda entera de eventos que, en el caso de ser superados de una manera satisfactoria, otorgarán al jugador el objetivo pertinente y le permitiran pasar al siguiente, habiendo un total de tres objetivos.
+El tiempo ente misión y misión es nulo.
+
 ##Controls
 Jigoku Do requiere de un teclado y ratón para jugar. 
 ###Mouse
