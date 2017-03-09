@@ -150,16 +150,17 @@ Will be used to create new Knights.
 ###Lumber Camp
 ![Lumber Camp](http://vignette1.wikia.nocookie.net/ageofempires/images/a/a1/Lumbercamps_hd.PNG/revision/latest?cb=20161224024630.png)
 
-##Map
+##Map and Campaign
 ###Player Inicial Spawn Point
 ![SpawnPoint](https://gyazo.com/e73dc7e52725225cf03de4d02b78f990.jpg)
-
+In this ubication the player will start the campaign of the game. It's first objective will be to recover the Village which will be currently under siege of enemy demons. It will begin a countdown of 40 minutes, which in case it arrives to an end the final boss will teleport to the player village and attack him.
 ###Player Village
 ![City 1](https://gyazo.com/d201af49a07aaa20f18f00bedc2645b3.jpg)
 ![City 2](https://gyazo.com/4b4664bb9c6b768e6173c795187d0079.jpg)
-
+At this point player will be going through the second quest which will consist of resisting waves of enemy troops (which will spawn every 45s to 1min with a total of 8 to 15 units per wave randomly selected) for 15 minutes.
 ###Enemy Fortress
 ![Fortress](https://gyazo.com/d057a5510e8cf73433a14606b71981bf.jpg)
+The final state of the game will consist of assaulting the enemy fortress, hub of the final boss. The player will need to go deep into enemy territory and overcome every enemy he faces.
 
 ##Core Loop
 In Jigoku Do the main loop will last between 10 and 20 minutes. It consists of an entire round of events that, in the case of being satisfactorily surpassed, will grant the player the relevant objective and allow him to move on to the next, having a total of three goals.
