@@ -22,6 +22,7 @@
  * [Development Planning](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#development-method)
    * [Development Method](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#development-planning)
    * [Development schedule](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#development-schedule)
+   * [Resources Required](https://github.com/GangBug/AgeofEmpiresII/wiki/Production-Plan#resource-requirements)
  * [Time Control](https://github.com/GangBug/AgeofEmpiresII/wiki/Production#time-control)
 
 [**Tech Design Document**](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document)
