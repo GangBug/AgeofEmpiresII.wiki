@@ -108,14 +108,12 @@ As in all the companies of the sector we must know that the most valuable resour
 
 
 | Personnel       | Mensual Cost | Time  |Total Cost|
-| ------------- :|-------------:| -----:| -----:|
+|: ------------- :|:-------------:|: -----:|: -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 
-|||Time|Total Cost|
-----------------------------------------
-|Personnel|Mensual Cost|Time|Total Cost|
+
 
 #Risk Plan & Contingences
 
