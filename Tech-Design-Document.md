@@ -31,7 +31,8 @@ Our game will be a short campaign with 3 missions based on the mechanics found o
 
 <h2>Target Hardware</h2>
 For now our main goal is to be able to play the game on our university's (CITM) equipment, specifically the laptops on class 101. They have the following components, which will be our minimum requirements for now:
-* SPECSSSSSS
+* Intel I3
+* 2GB RAM
 * Windows 10
 Ports for other platforms could be studied after launching the game on PC.
 
@@ -43,18 +44,27 @@ We hope not to need the use of branches during the development of the game. Howe
 
 <h2>Version List</h2>
 There are no releases of our game as of yet, but we hope to be able to follow the following schedule:
-* **V0.1(Vertical Slice)**:   
+* **V0.2(Vertical Slice)**:   
   Movement of one unit fully animated.    
-  First version of our map.
+  First version of our map.   
+  Basic UI in game.
+* **V0.3(Pre-Alpha)**:    
+  UI menu done.    
+  First mission almost finished.   
+  Villagers, Samurai, Knight and Archer included. 
+  Zerglings included.       
+  Resource system.   
+  Town center, barracks, stable and towers included.
 * **V0.5(Alpha)**:    
   Almost every unit in the game, including enemies.    
   Almost every building fully functionable.    
   Dialogues.    
-  At least 2 of the missions.    
+  Second mission.  
+  Demons included. 
   Full map.
 * **V0.7B(Beta)**:    
   All missions including dialogues.     
-  All units, buildings and enemies.    
+  All units, buildings and enemies (boss).   
   Basically, all the game's features in the GDD.
 * **V1.0(Gold)**:     
   Full game with the least amount of bugs possible.
