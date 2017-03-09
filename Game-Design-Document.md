@@ -126,12 +126,15 @@ Explanation.
 
 ##Map
 ###Player Inicial Spawn Point
-![SpawnPoint](https://gyazo.com/6b584f987807b2296dcc3770fc41ba27.png)
+![SpawnPoint](https://gyazo.com/e73dc7e52725225cf03de4d02b78f990.jpg)
+
 ###Player Village
-![City 1](https://gyazo.com/d201af49a07aaa20f18f00bedc2645b3.png)
-![City 2](https://gyazo.com/4b4664bb9c6b768e6173c795187d0079.png)
+![City 1](https://gyazo.com/d201af49a07aaa20f18f00bedc2645b3.jpg)
+![City 2](https://gyazo.com/4b4664bb9c6b768e6173c795187d0079.jpg)
+
 ###Enemy Fortress
-![Fortress](https://gyazo.com/d057a5510e8cf73433a14606b71981bf.png)
+![Fortress](https://gyazo.com/d057a5510e8cf73433a14606b71981bf.jpg)
+
 ##Core Loop
 Core Loop
 ##Controls
