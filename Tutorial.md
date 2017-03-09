@@ -22,6 +22,12 @@ En el viewPort del joc que esta dins del viewPort de l'editor es veuran les cose
 Per carregar animacions s'ha de pujar el png al zip (carpeta animation) junt amb el nou Units_data.xml editat. 
 Al codi s'ha d'afegir la textura (png) al Start de M_Animation i al SetUnit d'Animation (i obviament afegir la nova classe a unit_type al Unit.h).
 <hr>
+<h2>Entity system</h2>
+<p>
+TODO:
+
+</p>
+<hr>
 <h3>
 <b>Advertencies!</b>
 </h3>
