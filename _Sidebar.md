@@ -75,10 +75,10 @@
 
 [**Art Bible**](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible)
 
-   * [part1]()
-   * [part2]()
-   * [part3]()
-
+   * [Style](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#style)
+   * [References](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#references)
+   * [Organization](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#organization)
+   * [Characters](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible#characters)
 [**Audio Bible**]()
 
    * [part1]()
