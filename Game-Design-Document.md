@@ -110,6 +110,7 @@ Jigoku Do provoca distintos comportamientos en el jugador. En la siguiente tabla
 ![Hostile Units](https://gyazo.com/dcffea9efcb1fd13696c33582388765b.png)
 ####Final Boss
 ![Shiryo](https://gyazo.com/2cf14505ac0b3dd559ee1a1d281c2f02.png)
+
 Our final boss will consist of three different mechanics:
 * He will spin around himself dealing 50 HP damage to everything around 3 tiles around him.
 * Every time he looses 8% of his HP he will spit fire in a front line (2x10 tiles).
@@ -144,19 +145,19 @@ This Final Boss will have a total of 2000 HP. And won't follow the player outsid
 ![Fortress](https://gyazo.com/d057a5510e8cf73433a14606b71981bf.jpg)
 
 ##Core Loop
-En Jigoku Do el loop principal durará entre 10 y 20 minutos. Consiste en una ronda entera de eventos que, en el caso de ser superados de una manera satisfactoria, otorgarán al jugador el objetivo pertinente y le permitiran pasar al siguiente, habiendo un total de tres objetivos.
-El tiempo ente misión y misión es nulo.
+In Jigoku Do the main loop will last between 10 and 20 minutes. It consists of an entire round of events that, in the case of being satisfactorily surpassed, will grant the player the relevant objective and allow him to move on to the next, having a total of three goals.
+The time between mission and mission is null.
 
-##Controls
-Jigoku Do requiere de un teclado y ratón para jugar. 
-###Mouse
-Con el ratón el jugador podrá seleccionar y comandar unidades de la misma manera que los edificios amigables.
-###Keyboard
-El teclado dispondrá de atajos rápidos predefinidos para las órdenes:
-*	ESC: Pausa y Menú de juego.
+## Controls
+Jigoku Do requires a keyboard and mouse to play.
+### Mouse
+With the mouse the player will be able to select and command units in the same way as the friendly buildings.
+### Keyboard
+The keyboard will have shortcuts predefined for the commands:
+* ESC: Pause and Game Menu.
 ###Shortcuts
 ![Shortcuts](https://gyazo.com/ed0f9f021555341f43dfaaa828b75d20.png)
-Y de las siguientes unidades:
+And of the following units:
 *	Villager -> Town Center.
 *	Warrior -> Samurais.
 *	Archer -> Archery.
