@@ -81,8 +81,8 @@ Adds:
     * Superior Daemon
   * Implemented Boss Battle
   * Buldings added:
-    * Mine?
-    * House?
+    * Mine
+    * House
     * Archery
     * Monastery
 
@@ -100,6 +100,8 @@ Adds:
 
 You can look the Milestones & Sprint Calendary [**Here**](https://docs.google.com/spreadsheets/d/1k82ntm8-gNB5QWsCkAxxLcEzjlxJciXwk0tKcUZereM/edit?usp=sharing)
 
+
+In order to carry out a production process in an efficient and orderly way the gant diagram has been made.
 
 You can look the gannt chart [**Here**](https://docs.google.com/spreadsheets/d/1bWGW3g-KtwX-5qmi2zhftZ0_vGXmpE8e6WRYLlH1og8/edit?usp=sharing)
 
