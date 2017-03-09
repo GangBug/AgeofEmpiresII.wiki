@@ -93,7 +93,16 @@ Jigoku Do provoca distintos comportamientos en el jugador. En la siguiente tabla
 
 ## Units
 ###Friendly Units
-![Friendly Units](https://gyazo.com/1c5f09a19765b28b9632af3719adaa23.png)
+![Friendly Units](https://gyazo.com/357a51661d8777d311455a6623d103ba.png)
+####Villager
+![Villager](https://gyazo.com/1c0d0e25ab25e8ba9bf7bf7ee45b1244.png)
+####Samurai
+![Samurai](https://gyazo.com/a4a5b225831812077390724c4aa06957.png)
+####Archer
+![Archer](https://gyazo.com/58999ddba2b5489d07e210edbf1730be.png)
+####Knight
+![Knight](http://vignette1.wikia.nocookie.net/ageofempires/images/d/d0/Knightline.png/revision/latest?cb=20160126085308.png)
+
 ###Hostile Units
 ![Hostile Units](https://gyazo.com/dcffea9efcb1fd13696c33582388765b.png)
 ####Final Boss
