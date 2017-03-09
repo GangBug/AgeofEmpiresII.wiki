@@ -62,3 +62,5 @@ Three buttons, back goes to the main menu, start beggins the mission and load an
 <li>The info section, gives the player info about basis stats of a unit or building, production queue of a bulding and displays the units selected. </li>
 <li>Peasant assignment UI is a window displayed to assign peasants to the different jobs.</li>
 </ul>
+<b>Resume of the mission</b>
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/achivements.jpg]]
