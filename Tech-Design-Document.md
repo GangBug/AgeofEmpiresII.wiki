@@ -33,7 +33,7 @@ Our game will be a short campaign with 3 missions based on the mechanics found o
 For now our main goal is to be able to play the game on our university's (CITM) equipment, specifically the laptops on class 101. They have the following components, which will be our minimum requirements for now:
 * Intel I3
 * 2GB RAM
-* Windows 10
+* Windows 10      
 Ports for other platforms could be studied after launching the game on PC.
 
 <h2>Performance Budget</h2>
