@@ -6,7 +6,13 @@
  * [Info & Links ](https://github.com/GangBug/AgeofEmpiresII/wiki/Home#info)  
  * [Index ](https://github.com/GangBug/AgeofEmpiresII/wiki#index)  
 
-[**General Analysis**](https://github.com/GangBug/AgeofEmpiresII/wiki/GAnalysis)
+[**General Analysis**](https://github.com/GangBug/AgeofEmpiresII/wiki/General-Analysis)
+
+ * [Genre](https://github.com/GangBug/AgeofEmpiresII/wiki/General-Analysis#genre)   
+ * [Comparation with other RTS](https://github.com/GangBug/AgeofEmpiresII/wiki/General-Analysis#comparation-with-other-rts)  
+ * [Market positioning](https://github.com/GangBug/AgeofEmpiresII/wiki/General-Analysis#market-positioning)  
+ * [Technical Requirements](https://github.com/GangBug/AgeofEmpiresII/wiki/General-Analysis#technical-requirements)   
+ * [History](https://github.com/GangBug/AgeofEmpiresII/wiki/General-Analysis#history)  
 
 
 [**Production Plan**](https://github.com/GangBug/AgeofEmpiresII/wiki/Production)
