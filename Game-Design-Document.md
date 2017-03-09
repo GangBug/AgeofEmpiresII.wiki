@@ -119,10 +119,10 @@ Strongest and expensive troop of the Japanese army. Fast and effective against b
 ![Shiryo](https://gyazo.com/2cf14505ac0b3dd559ee1a1d281c2f02.png)
 
 Our final boss will consist of three different mechanics:
-* He will spin around himself dealing 50 HP damage to everything around 3 tiles around him.
+* He will spin around himself dealing 50 HP damage to everything around 3 tiles around him every 16 seconds.
 * Every time he looses 8% of his HP he will spit fire in a front line (2x10 tiles).
 * Every  12 seconds he will spawn between 8 to 12 Zerglings.
-This Final Boss will have a total of 2000 HP. And won't follow the player outside his chamber, if the player goes outside the boss will go back to his initial position and restore full health.
+This Final Boss will have a total of 2000 HP and the length of the fight will vary depending of the player's size army. And won't follow the player outside his chamber, if the player goes outside the boss will go back to his initial position and restore full health.
 
 ##Buildings
 ###Town Center
