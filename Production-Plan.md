@@ -109,7 +109,7 @@ As in all the companies of the sector we must know that the most valuable resour
 ###Budget
 
 
- Personnel | Mensual Cost | Time  |Total Cost
+ {| Personnel | Mensual Cost | Time  |Total Cost
 
 ---|---|---|---
 
@@ -127,7 +127,7 @@ As in all the companies of the sector we must know that the most valuable resour
 
  QA | 1000€ | x3 | 3000€
 
----|---|Total| 47409€
+---|---|Total| 47409€|}
 
 
 * Contingence Fund
