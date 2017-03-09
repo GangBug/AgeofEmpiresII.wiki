@@ -27,6 +27,43 @@ Al codi s'ha d'afegir la textura (png) al Start de M_Animation i al SetUnit d'An
 La idea d'aquest sistema és tenir una classe mare de la qual hereta qualsevol cosa que es vulgui posar a l'escena per tal d'aprofitar el polimorfisme. D'aquesta manera si es necessita una classe per fer qualsevol cosa que vagi a l'escena, aquesta hereta de Entity la qual disposa de funcionalitat que facilitarà la feina i té varis mètodes virtuals que pots sobreescriure.
 Quan vulguis afegir funcionalitat per crear instàncies de la teva nova classe mira com es fa en el entity manager per tal d'assegurar-te que ho fas com cal.
 </p>
+<h3>Qué és una Entity?</h3>
+<p>
+Com ja s'ha dit Entity és una classe base per a totes les que hi hagin d'aparèixer a l'escena, aquesta consta d'algun atributs i mètodes per abstreure funcionalitat genèrica que només cal programar un cop, d'aquesta manera et podràs centrar en la funcionalitat específica de la teva classe.
+</p>
+<h3>Qué fa entity per tu?</h3>
+<ul>
+<li>Posicions i jerarquia.</li>
+<p>
+
+</p>
+<li>Enable/Disable.</li>
+<p>
+
+</p>
+<li>DrawQuad.</li>
+<p>
+
+</p>
+<li>EnclosingBox.</li>
+<p>
+
+</p>
+<li>Texture.</li>
+<p>
+
+</p>
+<li>Métodes virtuals.</li>
+<p>
+
+</p>
+
+</ul>
+
+<h3>Info extra.</h3>
+<p></p>
+
+
 
 
 
