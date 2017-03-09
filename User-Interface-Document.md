@@ -46,5 +46,19 @@
 </ul>
 <b>Campaign</b><br>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Campaign.png]]
+Here we see basic info about the mission.
+<ul>
+<li>Objectives</li>
+<li>Importnat characters</li>
+<li>And other needful information and tips</li>
+</ul>
+Three buttons, back goes to the main menu, start beggins the mission and load an old mission.
 <b>Ingame</b><br>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Ingame.png]]
+<ul>
+<li>Resources display gives information about the resources you dispose to spend.</li>
+<li>Ingame notifications alerts player about what is happening in the world.</li>
+<li>Basic utilities displays buttons to interact with units, buildings and the world.</li>
+<li>The info section, gives the player info about basis stats of a unit or building, production queue of a bulding and displays the units selected. </li>
+<li>Peasant assignment UI is a window displayed to assign peasants to the different jobs.</li>
+</ul>
