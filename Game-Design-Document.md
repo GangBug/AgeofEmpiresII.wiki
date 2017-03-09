@@ -44,8 +44,46 @@ El jugador tendrá la capacidad de controlar sus tropas. Para ejercer dicho cont
 El jugador tendrá la opción de crear más tropas en los edificios pertinentes a cambio de los recursos necesarios.
 
 El jugador aprende el funcionamiento del juego (reglas, objetivos y recompensas) por ensayo y error, y sobre todo por experiencia previa si ha jugado al género o es un antiguo jugador de AoE. No existe ningún tipo de tutorial o guía a excepción de lo ofrecido en GitHub. 
+
 ###Resources gathering and management
 Test
+
+##Mechanics
+The player will interact with the entire game though two elements. Mouse and a Keyboard.
+###CURSOR
+Principal elemento de interacción jugador-juego mediante el que podrá seleccionar unidades y edificios. La jugabilidad está basada en el RTS original Age of Empires 2.
+###SELECCIONAR
+En ambos ejes el jugador podrá seleccionar manteniendo clic del botón izquierdo.
+###ORDENAR
+Con el clic derecho del ratón una vez seleccionada una tropa podrá ordenar que realice distintas tareas: construcción, recolección, moverse y atacar.
+Con el clic izquierdo del ratón si es una unidad básica la que tiene seleccionada podrá ordenarle la construcción/ reparación de edificios.
+
+##Aesthetics
+###PERSONAJES
+Jugador1 y Jugador2 (IA)
+###UNIDADES ALIADAS
+Tropas con un distintivo color azul.
+###UNIDADES ENEMIGAS
+Tropas demoníacas con un distintivo color rojo.
+###HUD
+####MISIÓN ACTUAL (OBJETIVO)
+En la esquina superior derecha de la pantalla se mostrará el objetivo actual que debe completar el jugador.
+####TEMPORIZADOR
+En el centro superior de la pantalla se mostrará el límite de tiempo para completar las tres misiones. 
+####MINIMAPA
+Mostrará en la esquina inferior derecha una representación a pequeña escala del mapa.
+####UNIDAD SELECCIONADA
+Situado en la parte central inferior de la pantalla, permite al jugador saber que unidad/unidades tiene seleccionadas en ese momento, así como información de esta (vida, ataque, rango, nombre y civilización). También se mostrará un circulo verde debajo de cada unidad seleccionada.
+####OPCIONES DE LA UNIDAD SELECCIONADA
+En la esquina inferior izquierda de la pantalla se enseñará al jugador mediante distintos iconos, con una inherente descripción de cada uno de ellos al pasar el cursos por encima, las distintas tareas y opciones que puede realizar la unidad seleccionada.
+####ENTORNO
+Jigoku Do cuenta con un extenso mapa que explorar poblado con distintos elementos.
+*	Árboles: distintos tipos de árboles que proveerán al jugador de madera como recurso que pueda emplear.
+*	Montañas: un seguido de montículos que dificultarán y barrerán el paso a las tropas tanto aliadas como enemigas por parte del jugador.
+*	Río: el mapa de Jigoku Do estará dividido en dos mitades por un gran río que irá de norte a sur en posición vertical.
+*	Arbustos: varia flora menor que poblará el mapa permitiendo al jugador recolectar comida de estos.
+
+
 
 
 
