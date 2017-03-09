@@ -112,35 +112,27 @@ As in all the companies of the sector we must know that the most valuable resour
 
  Personnel | Mensual Cost | Time  |Total Cost
 
---- | --- | --- | ---
 
  Lead| 3000€ | x3  | 9000€
 
---- | --- | --- | ---
 
- Management | 3001€ | x3  |9003€
 
---- | --- | --- | ---
+ Management | 3001€ | x3  | 9003€
+
 
  Lead Programmer | 2700€ | x3  | 8100€
 
---- | --- | --- | ---
 
  UI Programmer |2000 | x3 |6000€
 
---- | --- | --- | ---
 
  Lead Artist | 2000 | x3 |6000€
 
---- | --- | --- | ---
-
  Designer | 2102 | x3  | 6306€
 
---- | --- | --- | ---
 
  QA | 1000€ | x3 | 3000€
 
---- | --- | --- | ---
 
 ---|---|Total| 47409€
 
@@ -152,7 +144,6 @@ As in all the companies of the sector we must know that the most valuable resour
 Material resources will be based on the personal resources of each team member.
 
  Human Resources |  47409€ 
---- | --- 
 Contingence Fund | 4740.9 €
 --- | --- 
 Total | 52149.9 €
