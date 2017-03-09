@@ -107,11 +107,17 @@ You can look the gannt chart [**Here**](https://docs.google.com/spreadsheets/d/1
 As in all the companies of the sector we must know that the most valuable resource in a company is the developer. In this project the team is formed by 7 developers, each of us specialize in a different role in order to achieve a professional result.
 
 
+
 | Personnel       | Mensual Cost | Time  |Total Cost|
 |: ------------- :|:-------------:|: -----:|: -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
+
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
 
 
 
