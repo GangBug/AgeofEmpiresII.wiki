@@ -105,25 +105,25 @@ They are the most contrasted elements of the game to be able to differentiate th
 
 <h4>Villager</h4>
 <p>Simple villagers in cloth robes, weak in appearance.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/11.png|width=110px|height=170px]]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/11.png|width=22px|height=34px]]
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/12.jpg]]
 
 <h4>Samurai</h4>
 <p>Unit looks like a normal soldier, with protections and katana. More powerful than they seem.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/13.png|width=260px|height=450px]]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/14.jpg]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/13.png|width=52px|height=90px]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/14.jpg]]
 
 <h4>Archer</h4>
 <p>Soldier with bow, without armor.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/15.png]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/16.jpg]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/15.png|width=98px|height=102px]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/16.jpg]]
 
 <h4>Knight</h4>
 <p>Powerful soldier on horseback with armor.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/17.png]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/17.png|width=72px|height=168px]]
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/18.jpg]]
 
 <h4>Monk</h4>
 <p>Slow and weak unit with cloth clothes, but with magical healing power.</p>
-[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/19.png]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/20.jpg]]
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/19.png|width=46px|height=90px]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/20.jpg]]
 
 <h3>Enemy units</h3>
 <p>
