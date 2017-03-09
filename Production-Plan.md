@@ -63,50 +63,26 @@ Adds:
 
 * **Vertical Slide V-0.2** - [Friday 7-April-2017] 
 Adds:
-  * Movement of one unit fully animated
-  * First Version of the Map
-  * Basic UI ingame
+  * Movement of one unit fully animated.
+  * First Version of the Map.
+  * Basic UI ingame.
 
 * **Pre-Alpha V-0.3** - [Monday 24-April-2017] 
 Adds:
-  * UI Menu almost done
-  * Villagers movement & animations
-  * Resource System
-  * Villagers can create buldings
-  * First Mision almost done (Story UI & archers will be missing)
-  * Units added:
-    * Villagers (woman & man)
-    * Samurai
-    * knight
-    * zerglings
-    * Boss
-  * Buldings added:
-    * Town Center (with villager creator)
-    * Mill
-    * Barracks (With samurai Creator)
-    * Stable (With knight Creator)
-    * Tower
+  * UI Menu done.
+  * Resource System.
+  * First Mision almost done.
+  * Villagers, Samurai, Knight and Archer included.   
+  * Zerglings included.
+  * Town center, barracks, stable and towers included.
 
 * **Alpha.V-0.5** - [Monday 8-May-2017] 
 Adds:
-  * Dialogues & almost Story UI Added
-  * UI Menus finished
-  * Improved map
-  * second mision done & third mision in progress
-  * Save & load system
-  * The game will stop ( the animations will continue without damage)
-  * Units added:
-    * archer
-    * Monk
-    * Ranged daemon
-    * Superior Daemon
-  * Implemented Boss Battle
-  * Buldings added:
-    * Mine
-    * House
-    * Archery
-    * Monastery
-
+  * Almost every unit in the game, including enemies.
+  * Almost every building fully functionable.
+  * Dialogues.
+  * Second mission.
+  * Demons included. Full map.
 * **Beta.V-0.7** - [Friday 19-May-2017] 
 Adds: 
   * Bug Fixes
