@@ -39,7 +39,7 @@ All the gameplay of Jigoku Do is based on two systems:
 * Creation and control of units.
 * Collection of resources.
 
-Unit creation and management
+### Unit creation and management
 The player will have the ability to control his troops. To exert such control, he will first select and then command movement or attack.
 * Move: all troops will have the ability to move on a 2d plane which will contain all elements of the game.
 * Attack: The troops will have the ability to attack any enemy unit within reach.
