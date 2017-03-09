@@ -17,4 +17,9 @@ You can look the Tech Design Document [**Here**](https://github.com/GangBug/Ageo
 (Work in progress)
 #Audio Bible
 (Work in progress)
+#QA WorkFlow
+(Work in progress)
+#User Interface Plan
+(Work in progress)
 
+#Production Plan
