@@ -20,6 +20,10 @@ In this section we must emphasize:
 
 Around the methodology of work that we are going to use we will focus on the methodology Agile Scrum. We implemented two meetings a week, where we treated all the production issues of that moment. These meetings are scheduled for Tuesdays at 12:00 and on Fridays at 12:00.
 
+There will be 10 sprints which will be 3-1 weeks. There will be 10 sprints which will be 3-1 weeks. The following gantt diagram shows the different sprints & milestones that will be during the development.
+
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/P_SprintG.JPG]]
+
 We will also make a daily meeting in our curse channel, where we will try the three questions:
 
 •	What have I done since the last meeting?
