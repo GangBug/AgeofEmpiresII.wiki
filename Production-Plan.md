@@ -7,7 +7,14 @@ You can read that summary [Here](https://github.com/GangBug/AgeofEmpiresII/wiki/
 
 #Development Planning
 
-(Work in progress)
+In this section we must emphasize:
+
+- Development Method
+
+- Development schedule
+
+- Resource requirements
+
 
 ## Development Method
 
