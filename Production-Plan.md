@@ -126,6 +126,10 @@ In order to carry out a production process in an efficient and orderly way the g
 
 You can look the gannt chart [**Here**](https://docs.google.com/spreadsheets/d/1bWGW3g-KtwX-5qmi2zhftZ0_vGXmpE8e6WRYLlH1og8/edit?usp=sharing)
 
+##Resource requirements
+
+*******************************************
+
 #Risk Plan & Contingences
 
 In order to avoid and know how to react to any problems that we have during the development of the project, we try to have one or more contingencies for each of the potential risks and problems.
