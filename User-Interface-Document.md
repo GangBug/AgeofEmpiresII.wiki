@@ -64,3 +64,5 @@ Three buttons, back goes to the main menu, start beggins the mission and load an
 </ul>
 <b>Resume of the mission</b>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/achivements.jpg]]
+<b>Options</b>
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/options.jpg]]
