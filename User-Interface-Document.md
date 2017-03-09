@@ -67,4 +67,6 @@ Three buttons, back goes to the main menu, start beggins the mission and load an
 Here are displayed the final statistics.<br>
 <b>Options</b>
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/options.PNG]]
-Here will go some options to configure the game. <b>BUT</b> config will be cutoff if the production goes long and there is no more time to finish the project.<br>
+Here will go some options to configure the game. <b>BUT</b> config will be cutoff if the production goes long and there is no more time to finish the project.<br><br><br>In the future is some more UI is needed will be added in this document.
+
+
