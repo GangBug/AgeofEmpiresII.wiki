@@ -52,23 +52,22 @@ Para recolectar recursos deberá disponer de una basic unit (campesino) y de un 
 *	Mine: Oro
 *	Farm: Comida
 
-
 ##Mechanics
 The player will interact with the entire game though two elements. Mouse and a Keyboard.
-###CURSOR
+###Cursor
 Principal elemento de interacción jugador-juego mediante el que podrá seleccionar unidades y edificios. La jugabilidad está basada en el RTS original Age of Empires 2.
-###SELECCIONAR
+###Seleccionar
 En ambos ejes el jugador podrá seleccionar manteniendo clic del botón izquierdo.
-###ORDENAR
+###Ordenar
 Con el clic derecho del ratón una vez seleccionada una tropa podrá ordenar que realice distintas tareas: construcción, recolección, moverse y atacar.
 Con el clic izquierdo del ratón si es una unidad básica la que tiene seleccionada podrá ordenarle la construcción/ reparación de edificios.
 
 ##Aesthetics
-###PERSONAJES
+###Personajes
 Jugador1 y Jugador2 (IA)
-###UNIDADES ALIADAS
+###Unidades aliadas
 Tropas con un distintivo color azul.
-###UNIDADES ENEMIGAS
+###Unidades enemigas
 Tropas demoníacas con un distintivo color rojo.
 ###HUD
 ####Misión actual
@@ -99,22 +98,6 @@ Jigoku Do provoca distintos comportamientos en el jugador. En la siguiente tabla
 ![Hostile Units](https://gyazo.com/dcffea9efcb1fd13696c33582388765b.png)
 ####Final Boss
 Explanation.
-##Controls
-Jigoku Do requiere de un teclado y ratón para jugar. 
-###Mouse
-Con el ratón el jugador podrá seleccionar y comandar unidades de la misma manera que los edificios amigables.
-###Keyboard
-El teclado dispondrá de atajos rápidos predefinidos para las órdenes:
-*	ESC: Pausa y Menú de juego.
-
-###Shortcuts
-![Shortcuts](https://gyazo.com/ed0f9f021555341f43dfaaa828b75d20.png)
-Y de las siguientes unidades:
-*	Villager -> Town Center.
-*	Warrior -> Samurais.
-*	Archer -> Archery.
-*	Knight -> Stable.
-*	Monk -> Monastery.
 
 ##Buildings
 ###Town Center
@@ -137,5 +120,19 @@ Map
 ##Core Loop
 Core Loop
 ##Controls
+Jigoku Do requiere de un teclado y ratón para jugar. 
+###Mouse
+Con el ratón el jugador podrá seleccionar y comandar unidades de la misma manera que los edificios amigables.
+###Keyboard
+El teclado dispondrá de atajos rápidos predefinidos para las órdenes:
+*	ESC: Pausa y Menú de juego.
+###Shortcuts
+![Shortcuts](https://gyazo.com/ed0f9f021555341f43dfaaa828b75d20.png)
+Y de las siguientes unidades:
+*	Villager -> Town Center.
+*	Warrior -> Samurais.
+*	Archer -> Archery.
+*	Knight -> Stable.
+*	Monk -> Monastery.
 
 
