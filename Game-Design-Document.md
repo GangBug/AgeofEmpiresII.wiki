@@ -21,17 +21,18 @@ These following concepts will be the base of Jigoku Do:
 
 #Gameplay
 ##Core Gameplay
-OBJECTIVES:
-El principal objetivo de AoE 2: Jigoku Do es completar cada mission de una manera exitosa. Para ello el jugador deberá usar su ingenio para crear nuevas estrategias que se adapten al entorno y al enemigo usando sus tropas aliadas y los recursos naturales que ofrece el mapa.
-*	Pequeños: Derrotar unidades
- *	(Recompensa tangible: eliminar unidad enemiga) 
- *	(Recompensa intangible: Sonido de muerte) 
-*	Medianos: Completar misión
- *	(Recompensa tangible: cambio de escenario) 
- *	(Recompensa intangible: cambio de música) 
-*	Grandes: Completar campaña
- *	(Recompensa tangible: derrotar al jefe enemigo) 
- *	(Recompensa intangible: Sonido de muerte, música de victoria) 
+Objectives:
+The main objective of AoE 2: Jigoku Do is to complete each quest successfully. In order to do that the player will need to use his wisdom and ingenuity to build new strategies that fit the enviroment and the enemy, using his troops and natural resources around him.
+
+*	Small: Defeat hostile Units.
+ *	Tangible Reward: Remove enemy unit.
+ *	Intangible Rewardble: Death sound.
+*	Medium: Complete quest.
+ *	Tangible Reward: Change of music.
+ *	Intangible Reward: Music swap.
+*	Big: Complete the campaign.
+ *	Tangible Reward: Defeat the enemy final Boss.
+ *	Intangible Reward: Death sound and victory music.
 
 ##Gameplay Subsystems
 Toda la jugabilidad de Jigoku Do se basa en dos sistemas:
