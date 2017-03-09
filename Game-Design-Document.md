@@ -19,6 +19,10 @@ These following concepts will be the base of Jigoku Do:
 *	Hardcore: Strong learning curve. Previous experience in RTS games highly recommended.
 *	Replayable: Each game differs from the previous one. Multiple winning strategies.
 
+##References
+![References](http://media.vandal.net/i/1200x630/3-2016/201631410556_1.jpg)
+Age Of Empires 2: Jigoku Do is a tribute to the same original game mixing innovative elements that have contributed other games to the industry.
+The first referenced game is Diablo 2 since it incorporates part of its theme in enemy troops being these the same demons of the game. As a second reference we have chosen Warcraft 3. In this game we begin to distinguish extraodinary troops and superior to the rest with special abilities that we have based on the incorporation of a final boss to our campaign.
 #Gameplay
 ##Core Gameplay
 Objectives:
