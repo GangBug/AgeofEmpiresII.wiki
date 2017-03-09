@@ -143,6 +143,7 @@ Enemies controlled by AI. Being demons they must have a humanoid look but they l
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/25.png]][[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/26.jpg]]
 
 <h3>Size comparative</h3>
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/25b.png]]
 
 <h2>Buildings</h2>
 <p>The player will have the following buildings. All with an oriental style in its architecture.</p>
