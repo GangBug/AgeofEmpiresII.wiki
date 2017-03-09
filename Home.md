@@ -2,11 +2,9 @@ Welcome to the AgeofEmpiresII wiki!
 
 Age of Empires II is a real-time strategy (RTS) video game developed by Ensemble Studios and published by Microsoft. Released in 1999 for the Microsoft Windows and Macintosh operating systems, it was the second game in the Age of Empires series. A PlayStation 2 version was released by Konami in 2001, and a Nintendo DS spinoff, Age of Empires: The Age of Kings was developed by Backbone Entertainment in 2006. A Dreamcast port, by Konami, was canceled.
 
-![](https://upload.wikimedia.org/wikipedia/en/5/56/Age_of_Empires_II_-_The_Age_of_Kings_Coverart.png)
-
-The Age of Kings is set in the Middle Ages and contains thirteen playable civilizations. Players aim to gather resources, which they use to build towns, create armies, and defeat their enemies. There are five historically based campaigns, which constrict the player to specialized and story-backed conditions. There are three additional single-player game modes, and multiplayer is supported. 
 
 ##GangBug
+[[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Logo.png]]
 
 * Adrián Castillo ([adriancl1](https://github.com/adriancl1)) : Code 
 * Esteban Marín ([estebanmi](https://github.com/estebanmi)) : Team Lead
