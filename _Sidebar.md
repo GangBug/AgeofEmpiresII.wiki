@@ -34,10 +34,23 @@
 
 [**Game Design Document**]()
 
- * [Overview]()
+ * [Introduction]()
+  * [Overview]()
   * [Game Pillars]()
- * [part2]()
- * [part3]()
+ * [Gameplay]()
+  * [Core Gameplay]()
+  * [Gameplay Subsystems]()
+  * [Units]()
+   * [Friendly Units]()
+   * [Hostile Units]()
+  * [Buildings]()
+  * [Resources]()
+  * [Dynamics]()
+  * [Aesthetics]()
+  * [Map]()
+  * [Core Loop]()
+  * [Controls]()
+* [Contingency plans]()
 
 [**Quality Assurance WorkFlow**](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow)
 
