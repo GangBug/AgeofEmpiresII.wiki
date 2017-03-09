@@ -106,15 +106,41 @@ You can look the gannt chart [**Here**](https://docs.google.com/spreadsheets/d/1
 
 As in all the companies of the sector we must know that the most valuable resource in a company is the developer. In this project the team is formed by 7 developers, each of us specialize in a different role in order to achieve a professional result.
 
+###Budget
 
-
-
-
+* Personnel 
  Personnel | Mensual Cost | Time  |Total Cost
 --- | --- | --- | ---
+ Lead| 3000€ | x3  | 9000€
+--- | --- | --- | ---
+ Management | 3001€ | x3  |9003€
+--- | --- | --- | ---
+ Lead Programmer | 2700€ | x3  | 8100€
+--- | --- | --- | ---
+ UI Programmer |2000 | x3 |6000€
+--- | --- | --- | ---
+ Lead Artist | 2000 | x3 |6000€
+--- | --- | --- | ---
+ Designer | 2102 | x3  | 6306€
+--- | --- | --- | ---
+ QA | 1000€ | x3 | 3000€
+--- | --- | --- | ---
+| |Total| 47409€
+--- | --- | --- | ---
 
-1 | 2 | 3
+* Contingence Fund
+ Total Cost | 47409€ | 10% | 4740.9
 
+Material resources will be based on the personal resources of each team member.
+
+ Human Resources |  47409€ 
+--- | --- 
+Contingence Fund | 4740.9 €
+--- | --- 
+Total | 52149.9 €
+
+
+We are not responsible for the misuse of licenses or the use of these, since it is an educational project, if there is any type of problem, the university should be responsible.
 
 
 #Risk Plan & Contingences
