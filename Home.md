@@ -18,7 +18,7 @@ The Age of Kings is set in the Middle Ages and contains thirteen playable civili
 
 ##Info
 
-Do You want to follow us in our development? Follo us in:
+Do You want to follow us in our development? Follow us in:
 
 * [**Public Trello**](https://github.com/GangBug)  
 * [**Github GangBug Organization**](https://github.com/GangBug)  
