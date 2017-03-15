@@ -20,7 +20,7 @@ This team is made up of 7 members:
 * Marc Lopez ([MarcLF](https://github.com/MarcLF)) : Designer 		
 * Dani Triviño ([dibu13](https://github.com/dibu13)) : Artist 		
 		
-#Info		
+# Info		
 		
 Do You want to follow us in our development? Follow us on:		
 		
