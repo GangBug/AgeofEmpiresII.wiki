@@ -7,7 +7,7 @@ Age of Empires II is a real-time strategy (RTS) video game developed by Ensemble
 
 Age of Empires: Jigoku is an RTS based on the fact of the GangBug team, The game is based on the conquest of a fort inhabited by demons that terrorize and massacre a village. You must manage the scarce resources that exist on the map, produce all the troops and free the area from these heinous creatures. This Game is for the subject ProjectII on the Bachelor's degree in videogame design and development at the CITM in the Politechnic university of catalonia (Terrassa, Barcelona).
 	
-#GangBug		
+# GangBug		
 [[https://github.com/GangBug/AgeofEmpiresII/blob/Wiki/Logo.png]]		
 		
 This team is made up of 7 members:
@@ -38,7 +38,7 @@ Do You want to help us in our development? Now you can help us making issues for
 		
 * [**Github GangBug Issues**](https://github.com/GangBug/AgeofEmpiresII/issues) 		
 		
-#Index		
+# Index		
 		
 
 [**Home**](https://github.com/GangBug/AgeofEmpiresII/wiki/home)  
