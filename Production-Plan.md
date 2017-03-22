@@ -102,11 +102,11 @@ In order to carry out a production process in an efficient and orderly way the g
 
 You can look the gannt chart [**Here**](https://docs.google.com/spreadsheets/d/1bWGW3g-KtwX-5qmi2zhftZ0_vGXmpE8e6WRYLlH1og8/edit?usp=sharing)
 
-##Resource requirements
+## Resource requirements
 
 As in all the companies of the sector we must know that the most valuable resource in a company is the developer. In this project the team is formed by 7 developers, each of us specialize in a different role in order to achieve a professional result.
 
-###Budget
+### Budget
 
 * **Human Resources**
 
@@ -127,7 +127,7 @@ We are not responsible for the misuse of licenses or the use of these, since it 
 
 Neither has the taxes been added since we have not had time to meet with our business agent
 
-#Risk Plan & Contingences
+# Risk Plan & Contingences
 
 In order to avoid and know how to react to any problems that we have during the development of the project, we try to have one or more contingencies for each of the potential risks and problems.
 
@@ -143,7 +143,7 @@ Each risk will be given a degree of risk on a scale of 1 to 7, where 1 is critic
 
 In case of several problems at the same time they will be treated according to priority, that is, the more critical the more priority will be.
 
-#Time Control
+# Time Control
 How to know the time that every member of the team invests in the project?
 
 It should be noted that this is a difficult task, since being a group of students we can not establish schedules where the whole team get to work.That's why we have made a form of google where we fill each time we start an activity and we finish the following questions:
