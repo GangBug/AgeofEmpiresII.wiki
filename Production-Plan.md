@@ -1,11 +1,11 @@
-##Executive Summary
+## Executive Summary
 
 First, before beginning the content of the production plan, you can consult the Executive Summary to know briefly all the content of all documents that shows what will be the production of Age of Empires II: Jidoku Do. 
 
 You can read that summary [Here](https://github.com/GangBug/AgeofEmpiresII/wiki/Executive-sumary)
 
 
-#Development Planning
+# Development Planning
 
 In this section we must emphasize:
 
