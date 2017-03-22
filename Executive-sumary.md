@@ -1,4 +1,4 @@
-#Production Plan
+# Production Plan
 
 
 The agile Scrum method will be used in this project, with the aim of providing flexibility in production.
@@ -17,7 +17,7 @@ The development will focus on five playable versions each will be established as
 You can look the Production plan  [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Production-Plan)
 
 
-#Game Design Document
+# Game Design Document
 
 In this document we find the bases of Game design with which you must against the game. At all times of development will follow the format of this document, if there is any doubt you should contact our designer.
 
@@ -30,7 +30,7 @@ The TDD is a document where we detail how we will work in the development phase.
 
 You can look the Tech Design Document [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Tech-Design-Document)
 
-#Art Bible
+# Art Bible
 The art bible describes all the artistic features of the game. What styles, sizes, colors, programs, formats ... must be used. References for creating new art are also detailed.    
 
 You can look the Art Bible [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Art-Bible)
@@ -38,12 +38,12 @@ You can look the Art Bible [**Here**](https://github.com/GangBug/AgeofEmpiresII/
 The audio bible describes all the music and sounds that will be used in the game, including when they will have to be played.     
 
 You can look the Audio Bible [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/Audio-Bible)
-#QA WorkFlow
+# QA WorkFlow
 The QA WorfFlow explains how reporting, tracking and solving bugs will work while developing, and it includes some diagrams to help illustrate our workflow.
 
 You can look the QA WorkFlow  [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/QA-WorkFlow)
 
-#User Interface Document
+# User Interface Document
 The User Interface Document describes the user interface that we will use, including Menus and in-game mockups to show how we want the UI to look along with descriptions. It also includes diagrams that represent how everything is structured and how the player will navigate through the interface.
 
 You can look the User Interface Document [**Here**](https://github.com/GangBug/AgeofEmpiresII/wiki/User-Interface-Document)
