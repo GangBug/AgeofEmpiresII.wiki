@@ -159,7 +159,7 @@ In this ubication the player will start the campaign of the game. It's first obj
 ![City 2](https://gyazo.com/4b4664bb9c6b768e6173c795187d0079.jpg)
 At this point player will be going through the second quest which will consist of resisting waves of enemy troops (which will spawn every 45s to 1min with a total of 8 to 15 units per wave randomly selected) for 15 minutes.
 ### Enemy Fortress
-![Fortress](https://gyazo.com/d057a5510e8cf73433a14606b71981bf.jpg)
+![Fortress](https://gyazo.com/d057a5510e8cf73433a14606b71981bf.png)
 The final state of the game will consist of assaulting the enemy fortress, hub of the final boss. The player will need to go deep into enemy territory and overcome every enemy he faces.
 
 ##Core Loop
@@ -173,8 +173,8 @@ With the mouse the player will be able to select and command units in the same w
 ### Keyboard
 The keyboard will have shortcuts predefined for the commands:
 * ESC: Pause and Game Menu.
-### Shortcuts
-![Shortcuts](https://gyazo.com/ed0f9f021555341f43dfaaa828b75d20.png)
+### Buildings and Shortcuts
+![Shortcuts](https://gyazo.com/5ebd803234fdbab95d7da65d91671221.png)
 And of the following units:
 *	Villager -> Town Center.
 *	Warrior -> Samurais.
