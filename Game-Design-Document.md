@@ -100,7 +100,7 @@ Jigoku Do causes different behaviors in the player. In the following table we se
 
 ## Units
 ### Friendly Units
-![Friendly Units](https://gyazo.com/357a51661d8777d311455a6623d103ba.png)
+![Friendly Units](https://gyazo.com/ecc55c7bccc0fbf22f618c13d42e471a.png)
 #### Villager
 ![Villager](https://gyazo.com/1c0d0e25ab25e8ba9bf7bf7ee45b1244.png)
 
