@@ -175,6 +175,7 @@ The keyboard will have shortcuts predefined for the commands:
 * ESC: Pause and Game Menu.
 ### Buildings and Shortcuts
 ![Shortcuts](https://gyazo.com/5ebd803234fdbab95d7da65d91671221.png)
+
 And of the following units:
 *	Villager -> Town Center.
 *	Warrior -> Samurais.
