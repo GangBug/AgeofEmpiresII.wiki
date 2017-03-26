@@ -174,7 +174,7 @@ With the mouse the player will be able to select and command units in the same w
 The keyboard will have shortcuts predefined for the commands:
 * ESC: Pause and Game Menu.
 ### Buildings and Shortcuts
-![Shortcuts](https://gyazo.com/09a75cb738d39a7e842e2c2385518fa9.jpg)
+![Shortcuts](https://gyazo.com/5ebd803234fdbab95d7da65d91671221.jpg)
 And of the following units:
 *	Villager -> Town Center.
 *	Warrior -> Samurais.
